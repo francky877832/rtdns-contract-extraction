@@ -1,0 +1,16 @@
+QUALITATIVE CASE STATISTICS
+
+
+                   case_type  total_seed_cases  unique_questions  \
+0   absent_clause_correction               303               189   
+1  present_clause_correction               313               232   
+2     missed_answer_recovery               200               157   
+3  false_positive_regression               586               433   
+4  false_negative_regression               198               152   
+
+   consistent_2_seeds  consistent_3_seeds  consistent_4_seeds  
+0                  73                  31                  10  
+1                  68                  13                   0  
+2                  39                   4                   0  
+3                 128                  23                   2  
+4                  38                   7                   1  

@@ -1,0 +1,29 @@
+Archival audit, 29 December 2026. Not an independent inference run.
+ContractNLI-17, Kaggle version 18:
+https://www.kaggle.com/code/saahfranckyronsard/contractnli-17/output?scriptVersionId=376875173
+Protocol 352a250640187c927a36.
+24 evaluations, 4 metrics each, matched archived notebook at printed six-decimal precision (96/96).
+All 24 evaluation records show 2864 optimizer updates per corresponding run.
+A seed 42 RTDNS model directory with model.safetensors (496.25 MB), tokenizer and configuration was observed.
+CONTRACTNLI17_FINAL_RESULTS.zip (83.04 MB) was visible; download did not succeed and archive bytes were not validated.
+Not all checkpoints or predictions were independently recovered.
+CUAD-11 dynamic campaign, Kaggle dataset version 1:
+https://www.kaggle.com/datasets/jira877832/cuad11-final-results-3-methods4seeds
+Protocol 62c1b2de8f52cd467a09 from TEST_OPENED.
+12 development evaluations x 4 metrics matched local original JSON (48/48).
+12 test evaluations remain independently documented by the corrected local ZIP; not all online test prediction files were checked.
+Dataset listing: 304.69 MB, 3791 files, licence shown as Unknown.
+Do not assume all dynamic checkpoints are contained or licensed for redistribution.
+CUAD-11 separately trained Global Static:
+https://www.kaggle.com/code/jira877832/cuad-true
+Version 29 output all_methods_test_per_seed.csv contained the 4 Global Static rows.
+Mean test AUPR 66.6873028082%; sample SD 0.4371493328 percentage points.
+Version 30 output negative_retention_per_seed.csv confirms static negative budget 6730 and repeated exposure across epochs.
+https://www.kaggle.com/code/jira877832/cuad-true/output?scriptVersionId=381226649
+Static raw archives not completely recovered. ContractNLI static numerical source not independently verified in this audit.
+No remote repository has been created or modified. Current references are observed historical sources; verify rights before public redistribution.
+
+Additional ContractNLI Global Static check:
+Latest version, version 19, Copy & Edit target version identifier 381528181:
+https://www.kaggle.com/code/saahfranckyronsard/contractnli-17/output?scriptVersionId=381528181
+Protocol 352a250640187c927a36. Separate seed_42/global_static folder includes dev, test, model directory, complete/history and four epoch schedule files. Preview of dev and test metrics.json yields the two exact rows in results/static/contractnli_seed42_metrics.csv. Remaining static seeds and their aggregate were not independently checked. Do not treat partial records as a complete four-seed comparison.

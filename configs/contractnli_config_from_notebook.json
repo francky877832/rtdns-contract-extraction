@@ -1,0 +1,48 @@
+{
+  "config": {
+    "split_seed": 42,
+    "reference_fraction": 0.1,
+    "dev_fraction": 0.1,
+    "categories": 17,
+    "max_seq": 512,
+    "doc_stride": 256,
+    "max_query": 64,
+    "max_answer": 512,
+    "n_best": 20,
+    "epochs": 4,
+    "batch_size": 4,
+    "accumulation": 8,
+    "lr": 3e-05,
+    "weight_decay": 0.01,
+    "warmup_steps": 0,
+    "min_probe_docs": 5,
+    "max_probe_windows": 3,
+    "risk_iou": 0.5
+  },
+  "source_cell": 4,
+  "source_note": "Configuration transcribed from archived notebook; not a substitute for the original protocol manifest.",
+  "model": "FacebookAI/roberta-base",
+  "transformers": "4.57.1",
+  "reported_pytorch": "2.11.0+cu130",
+  "seeds": [
+    42,
+    43,
+    44,
+    45
+  ],
+  "main_methods": [
+    "global_dynamic",
+    "filtered_dynamic",
+    "rtdns"
+  ],
+  "protocol_id": "352a250640187c927a36",
+  "optimizer_updates_per_main_run": 2864,
+  "split_document_counts": {
+    "train": 339,
+    "reference": 42,
+    "dev": 42,
+    "official_test": 123,
+    "clean_test": 122
+  },
+  "test_note": "One exact train/test duplicate removed; official dev not used for model selection."
+}

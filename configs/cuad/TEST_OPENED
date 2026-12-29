@@ -1,0 +1,15 @@
+{
+  "protocol": "62c1b2de8f52cd467a09",
+  "seeds": [
+    42,
+    43,
+    44,
+    45
+  ],
+  "methods": [
+    "global_dynamic",
+    "filtered_dynamic",
+    "rtdns"
+  ],
+  "primary": "official_aupr"
+}

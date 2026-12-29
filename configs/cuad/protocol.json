@@ -1,0 +1,1691 @@
+{
+  "version": "CUAD11-RTDNS-filtered-v1",
+  "config": {
+    "split_seed": 42,
+    "reference_fraction": 0.1,
+    "dev_fraction": 0.1,
+    "categories": 11,
+    "max_seq": 512,
+    "doc_stride": 256,
+    "max_query": 64,
+    "max_answer": 512,
+    "n_best": 20,
+    "epochs": 4,
+    "batch_size": 4,
+    "accumulation": 8,
+    "lr": 3e-05,
+    "weight_decay": 0.01,
+    "warmup_steps": 0,
+    "min_probe_docs": 5,
+    "max_probe_windows": 3,
+    "risk_iou": 0.5
+  },
+  "model": "FacebookAI/roberta-base",
+  "transformers": "4.57.1",
+  "train_sha": "7de21d2bb741ac939e2a839ef9640634a5e0f9f40ea2b82c6833baf7db33dab4",
+  "categories": [
+    "Document Name",
+    "Parties",
+    "Agreement Date",
+    "Governing Law",
+    "Expiration Date",
+    "Effective Date",
+    "Anti-Assignment",
+    "Cap On Liability",
+    "License Grant",
+    "Audit Rights",
+    "Termination For Convenience"
+  ],
+  "manifest": {
+    "reference": [
+      {
+        "title": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+        "text_sha": "58e388eb35aff1afe846b198c03c748ebf46c3319776db9de101fa6404fee4c3"
+      },
+      {
+        "title": "Principal Life Insurance Company - Broker Dealer Marketing and Servicing Agreement",
+        "text_sha": "9b873fb5c07d8e45360fd5afec3b34075a4ec2b7c034b65e5f4fa1e4ab790ff9"
+      },
+      {
+        "title": "ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement",
+        "text_sha": "3bece7c6aecf39d1a4e18078220b9bc7042a5557cc22aa995d621a9280251a8f"
+      },
+      {
+        "title": "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement",
+        "text_sha": "94530ab10ee7c8bea9cb70fad7135ef0ddc47ecdffdbb7af0eb0a32944e54179"
+      },
+      {
+        "title": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT",
+        "text_sha": "1e241c448b0250ac67d501e748f77378bc43e73a7a758978d651b570a6bc2c98"
+      },
+      {
+        "title": "QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT",
+        "text_sha": "f0dacb41f0a41c700e99d7ec54321816834226649648694c219e64375a6f1f60"
+      },
+      {
+        "title": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT",
+        "text_sha": "2a3f16ae16288617a5a718c01d392eeb73963d1824dcc228e5b8d0f988e8562f"
+      },
+      {
+        "title": "ALLIANCEBANCORPINCOFPENNSYLVANIA_10_18_2006-EX-1.2-AGENCY AGREEMENT",
+        "text_sha": "d55b8581ec0c258cd6242cabb391addf75c4c4f583dbb396cf9d77c2604664ee"
+      },
+      {
+        "title": "INKTOMICORP_06_08_1998-EX-10.14-SOFTWARE HOSTING AGREEMENT",
+        "text_sha": "1c50b49a2436d927bc2df53be281919b01f21c76b85a37b3a000e873ae8aac2e"
+      },
+      {
+        "title": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
+        "text_sha": "1dc48f047abd675aa759572cbcbd53cd6ce51d8e93ab67d5a27b994ae090328b"
+      },
+      {
+        "title": "CnsPharmaceuticalsInc_20200326_8-K_EX-10.1_12079626_EX-10.1_Development Agreement",
+        "text_sha": "6d7a0106ade2aa231bb1f715a9a9b6e37be6bfb47c60ad6a5ae7c754e5ad8beb"
+      },
+      {
+        "title": "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",
+        "text_sha": "8fb18bd7b7ed05d3fa14ec19177c203a4cd868786d00eb2dc37944252057b555"
+      },
+      {
+        "title": "EmeraldHealthBioceuticalsInc_20200218_1-A_EX1A-6 MAT CTRCT_11987205_EX1A-6 MAT CTRCT_Development Agreement",
+        "text_sha": "2ee9b280569382ba34e3151bdf83ca002cb2f5c8f2c36dc2529c80191cabb4b2"
+      },
+      {
+        "title": "VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service Agreement",
+        "text_sha": "a8addec2b6e6bdb11f3b5cb6f4fd49e80bfd1ec7bb83448cb26f847b6cc73516"
+      },
+      {
+        "title": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT",
+        "text_sha": "160158360a87ce1f244ec1d4e3080df208bc263290082299c200f4a61de184f8"
+      },
+      {
+        "title": "DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement",
+        "text_sha": "32b1d97935f569fdb9a7b4271fd5941bd6f38f484017dfc2dffecbfb360e868e"
+      },
+      {
+        "title": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT",
+        "text_sha": "d7100a207fa2c8615849f2a1cc267a825437c5ccb249cfa2169e2eff0c1bcc07"
+      },
+      {
+        "title": "AIRTECHINTERNATIONALGROUPINC_05_08_2000-EX-10.4-FRANCHISE AGREEMENT",
+        "text_sha": "990d44a4161e969ba842f54f1bfef212bc3b5265068a9a8b98665dc0fde3868a"
+      },
+      {
+        "title": "ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT",
+        "text_sha": "53598b5a840ab866606d9ee9cb5fe62112da08b358e281634250767c3dbc7327"
+      },
+      {
+        "title": "RISEEDUCATIONCAYMANLTD_04_17_2020-EX-4.23-SERVICE AGREEMENT",
+        "text_sha": "e40d119ea108134977ba22b7817c300dcf894c3a59ba761e221e455dc2bae5ed"
+      },
+      {
+        "title": "LifewayFoodsInc_20160316_10-K_EX-10.24_9489766_EX-10.24_Endorsement Agreement",
+        "text_sha": "948485c6a80f7e992ca9b9e178f4c518bbb53c5b0637dd26f79c58e712828c2e"
+      },
+      {
+        "title": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement4",
+        "text_sha": "dc568cb22b9ef189574d5c745466146170bd256d7978a57fba951d34b12556c4"
+      },
+      {
+        "title": "AtnInternationalInc_20191108_10-Q_EX-10.1_11878541_EX-10.1_Maintenance Agreement",
+        "text_sha": "6ef0954d0e11c021218f4faf37ca73705b83da2a6ed06664d2ef65b2c591c453"
+      },
+      {
+        "title": "ADAPTIMMUNETHERAPEUTICSPLC_04_06_2017-EX-10.11-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "d9843e518586531aa8459d8436f4f180d56aa5379c80e412d3418bf7dd0054e0"
+      },
+      {
+        "title": "IMAGEWARESYSTEMSINC_12_20_1999-EX-10.22-MAINTENANCE AGREEMENT",
+        "text_sha": "b10ad8d03c693bbc4d36a899603738d3d36f93651dfe6731ebb04ac820c1ced3"
+      },
+      {
+        "title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_AMENDMENT",
+        "text_sha": "47b50ca902c71fef2de89993532f71908e1eeeefaa80f31554d6866c1e6db3c8"
+      },
+      {
+        "title": "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement",
+        "text_sha": "4e79390cabedf9b49265191211ed77d6f9f876ac2f291beb224a95623c1bd26b"
+      },
+      {
+        "title": "CERES,INC_01_25_2012-EX-10.20-Collaboration Agreement",
+        "text_sha": "add97c48e3dbe760fa528f10c127a087619bad3f54c2c81ca0eb4cc2e396fbbe"
+      },
+      {
+        "title": "RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement",
+        "text_sha": "ac42fd2f1d66597c43c7977d0b549c9ebcb0e970de49b4229169b7bfc622de48"
+      },
+      {
+        "title": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+        "text_sha": "c8767a0d616fa5d2ddc07d33e29c10bb4c64146b18379513f27917644e8f53c7"
+      },
+      {
+        "title": "RemarkHoldingsInc_20081114_10-Q_EX-10.24_2895649_EX-10.24_Content License Agreement",
+        "text_sha": "11c7356b3c37f393a9ab34374e4ac4622888a36f411de449232870d6bfa79baa"
+      },
+      {
+        "title": "RandWorldwideInc_20010402_8-KA_EX-10.2_2102464_EX-10.2_Co-Branding Agreement",
+        "text_sha": "2680ac6c3e29ca5a834e675a0fd3bb4538aca9f2f4267cc01d83a1ef975ae876"
+      },
+      {
+        "title": "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT",
+        "text_sha": "c227bcc72f352009f6b5f8b013b52e2d75a5a912a2e25d89eaa295024aa5a3c0"
+      },
+      {
+        "title": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",
+        "text_sha": "9e7aa74e30d3dbabd9ed2ff7e910d5cf94fde68954002a912d8c9df37cb683fb"
+      },
+      {
+        "title": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+        "text_sha": "1dfd864903b34128d1a6ca72a3cd0be375fe32f478c2b5f2c74444c33bd2f256"
+      },
+      {
+        "title": "BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT",
+        "text_sha": "80a4b24fdb75d69d5781c03172c195c24df546893bae776fcd29f47979c1e1b4"
+      },
+      {
+        "title": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+        "text_sha": "85c26196827dee17eef9552575b88553c0ad8acc07e06a20ec3ffbd128bb269a"
+      },
+      {
+        "title": "NEXSTARFINANCEHOLDINGSINC_03_27_2002-EX-10.26-OUTSOURCING AGREEMENT",
+        "text_sha": "b466cbf8465bdc522fdf504765d2e786aec412c3f1e38d80ec43f5dae70e1eaf"
+      },
+      {
+        "title": "LEJUHOLDINGSLTD_03_12_2014-EX-10.34-INTERNET CHANNEL COOPERATION AGREEMENT",
+        "text_sha": "67029b44058e9a8208e985a0cf33b25059cee7f61e183b87d0f724578ee1f16c"
+      },
+      {
+        "title": "TRANSPHORM,INC_02_14_2020-EX-10.12(1)-JOINT VENTURE AGREEMENT",
+        "text_sha": "64b59a04944c6fcf19a71d965738cc6964468de8d93d63aa6f247becb9dced59"
+      },
+      {
+        "title": "RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement",
+        "text_sha": "57852eae2fb69bbcaaa015d12ac7adada5507638e5d93c74c1b5c3762c094ecd"
+      }
+    ],
+    "dev": [
+      {
+        "title": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement",
+        "text_sha": "59c36a6df826fb1c85ee5a024f705a9a48b28df8d16006155fb32b45e398f5be"
+      },
+      {
+        "title": "ATENTOSA_07_06_2020-EX-99.1-JOINT FILING AGREEMENT",
+        "text_sha": "ffaf57bd2a1d86b48ce9a6e0aa50b75e5b7c40b231c0eb8d00b0ecac24313e8d"
+      },
+      {
+        "title": "NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT",
+        "text_sha": "825f0e34b331e32ebfdb72cf3b27726cc899a9b4d21b46bb98ff2900c5ae9a36"
+      },
+      {
+        "title": "FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "436064b818ef4ba5fc6bba3661bead020fdd1032a8930bd87a1c5557a6c386b2"
+      },
+      {
+        "title": "AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT",
+        "text_sha": "6149acf639f55fc2a9c99b8e9257e424c6424baefd3c700f79a04a871a5a5db2"
+      },
+      {
+        "title": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement",
+        "text_sha": "1c79164b9f5bfbf7d34e9a6caf4836f907a0acfd3747d4ec62e3108feee3c824"
+      },
+      {
+        "title": "CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT",
+        "text_sha": "accbac6c55782aa122c31691de40bb3497be2033db2d7d9390df2fe0460779e3"
+      },
+      {
+        "title": "BNLFINANCIALCORP_03_30_2007-EX-10.8-OUTSOURCING AGREEMENT",
+        "text_sha": "24edf4b79c60125ccd4076ec32df554217ed33aa535492f51610ae07b8e0a629"
+      },
+      {
+        "title": "PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement",
+        "text_sha": "2f86458e7916d0b7f96682230c505f5512542f77d7a2fab60f3b7b9fbd57ff9b"
+      },
+      {
+        "title": "IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT",
+        "text_sha": "8061acb78346a2371773deced7e87659438600376c2f725e62f8469f018f79de"
+      },
+      {
+        "title": "BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement",
+        "text_sha": "71e23af2b6d79b30ef87a446db5da84249dd771e20b75ff1102c881553a74cff"
+      },
+      {
+        "title": "BLUEROCKRESIDENTIALGROWTHREIT,INC_06_01_2016-EX-1.1-AGENCY AGREEMENT",
+        "text_sha": "3feb95f1d8f15c863656b87135a5358e2a8ce591766ac1f512b5706cbd62e342"
+      },
+      {
+        "title": "WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement",
+        "text_sha": "5cf052b211c5e147fed9332531acbd9ef30989ec60f41143a406d0f895c061f4"
+      },
+      {
+        "title": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part1",
+        "text_sha": "a0bb69e28eed9855f31fd4158290d0d82a0891df19cf5422522b2120ed819156"
+      },
+      {
+        "title": "ASHWORTHINC_01_29_1999-EX-10.(D)-PROMOTION AGREEMENT AND NANTZ COMMUNICATIONS, INC.",
+        "text_sha": "aae5710066e05bbd2f951c83fb8caf5cd1f14498e351ed6a2caf2cc51e220a77"
+      },
+      {
+        "title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement1",
+        "text_sha": "01c4af3b310dd449d3f760a97dc6fb78c793182dd5d9e0dd9ef46320bb0fd7dc"
+      },
+      {
+        "title": "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement1",
+        "text_sha": "00f469fcd4efec499b0210ca4ba43389e38f3097eae478a446f1a5370e3d52b3"
+      },
+      {
+        "title": "CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement",
+        "text_sha": "c3a292c50aa6a2597f6cfab46854556f7972306a991fc13e9e5d244e798ecdfb"
+      },
+      {
+        "title": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT(1)",
+        "text_sha": "931d7dcd689f9d21b322c5325dfce2f87cb3f178fabcd322962fd8c05b59f370"
+      },
+      {
+        "title": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT",
+        "text_sha": "931d7dcd689f9d21b322c5325dfce2f87cb3f178fabcd322962fd8c05b59f370"
+      },
+      {
+        "title": "ArtaraTherapeuticsInc_20200110_8-K_EX-10.5_11943350_EX-10.5_License Agreement",
+        "text_sha": "dcee0280d90d62211af566f333597b05c55193f1cf37286c2422080023b88ed8"
+      },
+      {
+        "title": "SANDRIDGEENERGYINC_08_06_2009-EX-10.6-OPERATIONS AND MAINTENANCE AGREEMENT",
+        "text_sha": "c0347cb1b9a42cc9a180e29b48f2afd0667303b9ce1e374f262b6c7ffae4141c"
+      },
+      {
+        "title": "LIGHTBRIDGECORP_11_23_2015-EX-10.26-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "f9771ab3326ae589339387ec8c6376cba7425efd93800d1375e32e733c1e3545"
+      },
+      {
+        "title": "CCAINDUSTRIESINC_04_14_2014-EX-10.1-OUTSOURCING AGREEMENT",
+        "text_sha": "2f438f376ccf5c47d816ad8de04dbef0eefaad577b33d7e0d26deeb4583b363f"
+      },
+      {
+        "title": "InvendaCorp_20000828_S-1A_EX-10.2_2588206_EX-10.2_Co-Branding Agreement",
+        "text_sha": "e4a19fe18951bcabc80523760006beb46772701c0899b382236c42f76f6aa32c"
+      },
+      {
+        "title": "PhasebioPharmaceuticalsInc_20200330_10-K_EX-10.21_12086810_EX-10.21_Development Agreement",
+        "text_sha": "3582fdcd0d52f9403a38f3f824f80ddcbcbb34272d245530af3e38e8bd2c4d0a"
+      },
+      {
+        "title": "INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT",
+        "text_sha": "1f03b68ab1bd24c0c5972aa53379ca9977dac15901f74202f976a1eb5cb1e126"
+      },
+      {
+        "title": "OFGBANCORP_03_28_2007-EX-10.23-OUTSOURCING AGREEMENT",
+        "text_sha": "d709bcca68a568b566ec30da7796a9616c60064f615f973f8d761c91bcfd60d4"
+      },
+      {
+        "title": "STARTECGLOBALCOMMUNICATIONSCORP_11_16_1998-EX-10.30-CONSTRUCTION AND MAINTENANCE AGREEMENT",
+        "text_sha": "0485168643931b987b426b8149397b838aa18fa44e69a270acb98892cbd20e10"
+      },
+      {
+        "title": "ClickstreamCorp_20200330_1-A_EX1A-6 MAT CTRCT_12089935_EX1A-6 MAT CTRCT_Development Agreement",
+        "text_sha": "ceb6efd173576c9195d20298fbd16a7eaf7c8d61c9180567917811becf28491a"
+      },
+      {
+        "title": "Loop Industries, Inc. - Marketing Agreement",
+        "text_sha": "1c7d929f04bbefc1917a816e401cb55e73baf36cb46011fbd5bf343bf8bc8981"
+      },
+      {
+        "title": "ALLISONTRANSMISSIONHOLDINGSINC_12_15_2014-EX-99.1-COOPERATION AGREEMENT",
+        "text_sha": "e968cac1857e532159edc65b4fb0f36d632686c81be0a33d9f75ca4d768208ee"
+      },
+      {
+        "title": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement1",
+        "text_sha": "ecda7c6c3e6d3944fa8735b4899b23d6e705ecc174f7a7169d8d609f84d5d4fc"
+      },
+      {
+        "title": "SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement",
+        "text_sha": "26bec244e3adbe78cc9164357f8ba08964e8578b0bc8592cd1d7a0906ddd0721"
+      },
+      {
+        "title": "SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT",
+        "text_sha": "b932ddd6b8aaf399c5f3a4c75b06f47185ff4dc71a6a1cb4338b6c183f002d40"
+      },
+      {
+        "title": "UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement",
+        "text_sha": "6148cadf36519d4d5a0db88fbd47a48d83fb0cc82b1abd1c4a06dce4972bb651"
+      },
+      {
+        "title": "GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT",
+        "text_sha": "d9f282e388d83269bf54460214920d5511a1abb7493fd616e0a110a4882093bd"
+      },
+      {
+        "title": "XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "c515c714bfcc299f8d1edba82130796c55b56015f622cdad459977a337cc5b63"
+      },
+      {
+        "title": "HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT",
+        "text_sha": "941da515a07fb8c0b93928315f0ff4dc6442b68aff766dfa0895332e192a2941"
+      },
+      {
+        "title": "REGANHOLDINGCORP_03_31_2008-EX-10-LICENSE AND HOSTING AGREEMENT",
+        "text_sha": "9cba39baad1e82b8828e5709ced12b3dd39ca646371a8b57b6f860c66529beaa"
+      },
+      {
+        "title": "MANUFACTURERSSERVICESLTD_06_05_2000-EX-10.14-OUTSOURCING AGREEMENT",
+        "text_sha": "99d43fc902175d43f5e0a48246ba922faef45ff2e7f5edbc79321e18f14b5042"
+      },
+      {
+        "title": "DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement",
+        "text_sha": "7425a105e1359a8556b6c2dbf4cad563e541e8f9604fa06b8c9ba65bd3a6121b"
+      }
+    ],
+    "train": [
+      {
+        "title": "Sonos, Inc. - Manufacturing Agreement ",
+        "text_sha": "f3c145e617dc0f13721672e8b22b5122ebdc43a3ca1f99843506444c76b20b0d"
+      },
+      {
+        "title": "SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT",
+        "text_sha": "d887938f10a27bc7cef15953f8103f9e2beceb9c4662a48fed14e27ccb13975a"
+      },
+      {
+        "title": "HUBEIMINKANGPHARMACEUTICALLTD_09_19_2006-EX-10.1-OUTSOURCING AGREEMENT",
+        "text_sha": "cda7be6fec805404c602fe703308a2f92c3cb869d251cd8147166c277cb04828"
+      },
+      {
+        "title": "FOUNDATIONMEDICINE,INC_02_02_2015-EX-10.2-Collaboration Agreement",
+        "text_sha": "62ef977a93be0f170940ce0031442dc133b2af901fcd8454e7ea33dcfaf18f19"
+      },
+      {
+        "title": "StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement",
+        "text_sha": "fb0e9f08a1943ac63bc2d8c5588ddef5a22b736cf110f40c0a626e36ee2bb988"
+      },
+      {
+        "title": "MOSSIMOINC_04_14_2000-EX-10.14-ENDORSEMENT AGREEMENT",
+        "text_sha": "ea5f40d6f34dfebc110bc7fa0157547658d3ed06e99a46f8c3d20a23e13bc99e"
+      },
+      {
+        "title": "WARNINGMANAGEMENTSERVICESINC_12_10_1999-EX-10-ENDORSEMENT AGREEMENT",
+        "text_sha": "87cf1683656685936ad2b21846437bff25af224169def2daa3830e4e9c02ad22"
+      },
+      {
+        "title": "ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement",
+        "text_sha": "31b4e715f61a29c050d94efa7f8bfa19bed4ee0b314426f5fcf8a1540c079cd9"
+      },
+      {
+        "title": "SalesforcecomInc_20171122_10-Q_EX-10.1_10961535_EX-10.1_Reseller Agreement",
+        "text_sha": "9feae3b5fcd9a6a18c8c95ae95d8fdb3205e1e70fd8b576a506132ed06901b0f"
+      },
+      {
+        "title": "PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement",
+        "text_sha": "e9f21bdfedd8a78b8b9546bf7b71d6f7bd46d08751a99f32672e35e726424405"
+      },
+      {
+        "title": "WARNERCHILCOTTPLC_12_31_2003-EX-4.36-DEVELOPMENT AGREEMENT",
+        "text_sha": "d410da4f50c77192dd2af1c49b533fb81ebd26ff539d5b175ae26e114216f4a6"
+      },
+      {
+        "title": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement1",
+        "text_sha": "8082ef5195f46778454872f446ddeb16db128684c9086acefd9ba3e4dd822f65"
+      },
+      {
+        "title": "SimplicityEsportsGamingCompany_20181130_8-K_EX-10.1_11444071_EX-10.1_Franchise Agreement",
+        "text_sha": "d5411b6ec4ac8f071740774565201cc88fd2c94b3e490fcfdf108a54c112bcfe"
+      },
+      {
+        "title": "INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement",
+        "text_sha": "a2f65205c014f07668232992f417947804f358066846bd0b2adc88f7bd5d29d0"
+      },
+      {
+        "title": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement",
+        "text_sha": "1095f433eb8827a29ab8af91d76f20324c9a5ba9e4a97e045b991b464d6ce977"
+      },
+      {
+        "title": "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement3",
+        "text_sha": "a01e887f0f60c95ccc94c4b19b7255e5e42796d14eeaa294af80642c34117702"
+      },
+      {
+        "title": "PharmagenInc_20120803_8-KA_EX-10.1_7693204_EX-10.1_Endorsement Agreement",
+        "text_sha": "d188313232d9d8144daac28f2aa620c3520b697d9a96d4b1d611493d1ee8204a"
+      },
+      {
+        "title": "LeadersonlineInc_20000427_S-1A_EX-10.8_4991089_EX-10.8_Co-Branding Agreement",
+        "text_sha": "716047149bfdf1af02259cf3bc27cbe842eed0351f1385fc7cb962137362db8a"
+      },
+      {
+        "title": "ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",
+        "text_sha": "a04086262c57e5e5b0fb2685c2a48f07d506cf60a863a9cc54f2bf773bb76582"
+      },
+      {
+        "title": "KNOWLABS,INC_08_15_2005-EX-10-INTELLECTUAL PROPERTY AGREEMENT",
+        "text_sha": "973e50c03a561b9d3a5b49000a3a8db7023e79299e88292adf10e8ff62629678"
+      },
+      {
+        "title": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement1",
+        "text_sha": "28d576be5e7375a81de1df88c28504be540f4da1e7575eb30a1de1bafcce5da4"
+      },
+      {
+        "title": "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT",
+        "text_sha": "b58e078d21f4de5ad8052a26a7ef86bf7cd097c3fb76bfd2a77aaf46e6aa9c98"
+      },
+      {
+        "title": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT",
+        "text_sha": "befa9e7f182c1b99738d6420c157cd1ae4d8b36d2eb525aa8b50b6aac7325137"
+      },
+      {
+        "title": "PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT",
+        "text_sha": "211990956f026c4e8d4ce81267324ca22a6aa01107ed28ea95decd7e8001fb18"
+      },
+      {
+        "title": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+        "text_sha": "5bf46d70c413d69a5dad5fdf7ab6b673e8dd0369ac8a6de25e5c4109049c7f93"
+      },
+      {
+        "title": "TRUENORTHENERGYCORP_02_08_2007-EX-10.1-DEVELOPMENT AGREEMENT",
+        "text_sha": "9252d34b5774b7b6782efb15d1221c58e7bff8eda903b81742531e0a44c2afec"
+      },
+      {
+        "title": "MARTINMIDSTREAMPARTNERSLP_01_23_2004-EX-10.3-TRANSPORTATION SERVICES AGREEMENT",
+        "text_sha": "ec48109e6e32bb740deb9c656cf533b4a467f36d183e437a5d2b2a3ecaa7fea8"
+      },
+      {
+        "title": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2",
+        "text_sha": "0e222ba1c8c5c207116b973143707114448422192d0f0b38484b18d14cfe3cd0"
+      },
+      {
+        "title": "BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT",
+        "text_sha": "dc1c6edec812100204f403b499b80b8ddaef414d8743b844c61d9b47ade90ebf"
+      },
+      {
+        "title": "GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT",
+        "text_sha": "ec8304299c580ac349d0d72ca19aa0bb54ea653954978b4f9660f562e99066b0"
+      },
+      {
+        "title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2",
+        "text_sha": "8687d996fbc0211be27a44edeeb7aa77e538ff1e0868f0b1a61c9f54de2a131a"
+      },
+      {
+        "title": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+        "text_sha": "c4004dfd28db0e2eb4b202173382dba405a914dc88c8135830a77d47be4246a9"
+      },
+      {
+        "title": "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT",
+        "text_sha": "9985a32a08a65476f3175aea1663c3955c60fb30d75ac5836bd2ddc5b745a55a"
+      },
+      {
+        "title": "BLUEHILLSBANCORP,INC_05_20_2014-EX-1.1-AGENCY AGREEMENT",
+        "text_sha": "cf0152f20fcb2fe2f52a228ee90ce716df59e06db67bb2f27fa3c88b19a7945c"
+      },
+      {
+        "title": "INNOVIVA,INC_08_07_2014-EX-10.1-COLLABORATION AGREEMENT",
+        "text_sha": "dc6873df320944597660f4f7f52648c1a31a2c48bb8efb8db8564235cdefe5d4"
+      },
+      {
+        "title": "SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement",
+        "text_sha": "cd7c8a068da90a0aa3a6fda5823dbbdd52996158a0afe38895de517e281756f1"
+      },
+      {
+        "title": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement",
+        "text_sha": "2b97da966285f519d128d0f0b31bb9f3bb28c043e7003e4d1009b1a87ca00ed2"
+      },
+      {
+        "title": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2",
+        "text_sha": "830bed0f78dd7c9004e53b98de9e6dd33571ab0e4513736d9546656a1cb4fac0"
+      },
+      {
+        "title": "BloomEnergyCorp_20180321_DRSA (on S-1)_EX-10_11240356_EX-10_Maintenance Agreement",
+        "text_sha": "01fb0f2faa836e5d6e696d91659a8d4073eea44e4a9e69aa10674c86e9687bae"
+      },
+      {
+        "title": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2",
+        "text_sha": "a9b50e2218a13b69037a168f8cf9fcd17a58d554405edf5d87f4a1f828fe6e03"
+      },
+      {
+        "title": "HYDRONTECHNOLOGIESINC_03_31_1997-EX-10.47-SPONSORSHIP AGREEMENT",
+        "text_sha": "e735adab38bb98750b2f6343366698124955c7d9281e7aaeaa2b12aa1034fbf2"
+      },
+      {
+        "title": "WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT",
+        "text_sha": "c7b010543ee5067b78291a9f897431707dced8d851fae6bfaabc6d2dc40fafb3"
+      },
+      {
+        "title": "HertzGroupRealtyTrustInc_20190920_S-11A_EX-10.8_11816941_EX-10.8_Trademark License Agreement",
+        "text_sha": "d155906325e1473f9dcb860a3776970a37cb482feb177f843aa43d62711e557a"
+      },
+      {
+        "title": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement",
+        "text_sha": "b694468b5596ceca5d6752c8c727f2c8b44b727065eca8225bbf803f4e8a7aee"
+      },
+      {
+        "title": "Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT",
+        "text_sha": "6be259cb06ac4e325286c0ed2b01b74e1cd0936ce97f558f1b8331dddf25d25d"
+      },
+      {
+        "title": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT",
+        "text_sha": "725954266bcf439fc117283b4f543631719ab9af7dd4bb10650fb0c071777c5e"
+      },
+      {
+        "title": "IOVANCEBIOTHERAPEUTICS,INC_08_03_2017-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "75c9e2ab36db35979b84c452846efaa0fd767ce6e2de97c785709e6aeaae131f"
+      },
+      {
+        "title": "SUNTRONCORP_05_17_2006-EX-10.22-MAINTENANCE AGREEMENT",
+        "text_sha": "5f0201f775e932d1761bc6973216d439ac9185dd319b16b8d6ba486274f1470e"
+      },
+      {
+        "title": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1",
+        "text_sha": "50c360410f6506cc4e9942c466b5a932a4f92728075fda1d6fbad50148df2ae4"
+      },
+      {
+        "title": "XYBERNAUTCORP_07_12_2002-EX-4-SPONSORSHIP AGREEMENT",
+        "text_sha": "fb4c4833731780ddfceed5f226c2f293540039d94a12f6726d54c40577a8811f"
+      },
+      {
+        "title": "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT - Escrow Agreement",
+        "text_sha": "1cad6f1ed9723eeabb1193851fc8c0557391830a0fd06e2236967f11f9662e21"
+      },
+      {
+        "title": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement",
+        "text_sha": "6cc11861d2349722aedd088602469666cd5e01c1f4485509c1c15d7decf44005"
+      },
+      {
+        "title": "BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT",
+        "text_sha": "5429b74b4b8bfa4e2a6a1c31e1c95210ec7e30b9dc209bc5fb8f179dda61a695"
+      },
+      {
+        "title": "FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement",
+        "text_sha": "132dc070ccce4383ede5db3c85c76c0dadb4410454a07be6ca4d2575a8179d6a"
+      },
+      {
+        "title": "TheglobeComInc_19990503_S-1A_EX-10.20_5416126_EX-10.20_Co-Branding Agreement",
+        "text_sha": "c04b0c3491fc337b1436f5e1dc79c9243f07e38541ff065afdb77199e36e6b6e"
+      },
+      {
+        "title": "GRIDIRONBIONUTRIENTS,INC_02_05_2020-EX-10.3-SUPPLY AGREEMENT",
+        "text_sha": "80e4c34c5a7d988d094e2d0c08e069b9d00e1f75138be10c23fc44bf2dac86d6"
+      },
+      {
+        "title": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+        "text_sha": "d0756868144869d25e772cd9ac4d9a2d799a271f0ae50aa5af173f772cdf9216"
+      },
+      {
+        "title": "RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement",
+        "text_sha": "ff843d2fe3d58d592b61093e70b041476820aeb40fc9b0f5789480e44bff9dd1"
+      },
+      {
+        "title": "VnueInc_20150914_8-K_EX-10.1_9259571_EX-10.1_Promotion Agreement",
+        "text_sha": "a20dbfdc681e33519cb4f5c822ee859f9e5c53debee23b55cf0fe902920e804f"
+      },
+      {
+        "title": "PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT",
+        "text_sha": "c61fde2de1d68bb833ca44cff9064035743e8ef0f031af1014057d8fcf1bf1a0"
+      },
+      {
+        "title": "WaterNowInc_20191120_10-Q_EX-10.12_11900227_EX-10.12_Distributor Agreement",
+        "text_sha": "a08ea0670b6cf5fec2ddaabb0b97521120f867676865cde2f848c416ea924798"
+      },
+      {
+        "title": "LegacyEducationAllianceInc_20141110_8-K_EX-10.9_8828866_EX-10.9_Endorsement Agreement",
+        "text_sha": "9ae9c97792169358026f55190283fb7ccaf1a6365c0cfb51e279d8985f3aec7c"
+      },
+      {
+        "title": "KIROMICBIOPHARMA,INC_04_08_2020-EX-10.28-JOINT VENTURE AGREEMENT",
+        "text_sha": "5ea9a08d4359e5636653231b13d2b03704bc991cca95462c7173c5fe2da24ed0"
+      },
+      {
+        "title": "FIBROGENINC_10_01_2014-EX-10.11-COLLABORATION AGREEMENT",
+        "text_sha": "a178ec302311dd7f6cc16394042a9207c631a9832894decff5dcb3e052b8d849"
+      },
+      {
+        "title": "CORALGOLDRESOURCES,LTD_05_28_2020-EX-4.1-CONSULTING AGREEMENT",
+        "text_sha": "182db3e9e5a5f969a652dd7cebe9317ecdaea3c0121efba1307c2317fc918de0"
+      },
+      {
+        "title": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1",
+        "text_sha": "cf12d93f587c84c7dec3401b83af04a15e61d53f53ceb042a08b5ea1dba544b2"
+      },
+      {
+        "title": "ZogenixInc_20190509_10-Q_EX-10.2_11663313_EX-10.2_Distributor Agreement",
+        "text_sha": "14b88c6c5ec9de43118fc182f8d0c5812479f1254841373a561ef1acb62b98e2"
+      },
+      {
+        "title": "CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT",
+        "text_sha": "3759f4cf5b4af15d8802f747a833a595c4ec70b287bd4cd0356d90df34fd70b8"
+      },
+      {
+        "title": "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT",
+        "text_sha": "7491badaac7169e621b902d53da003e0adbf28774f59dbfff835473d478ec7db"
+      },
+      {
+        "title": "TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement",
+        "text_sha": "3e989815f149cfdf649967b183bcef42ac417384730a9c1c89701feaf7852729"
+      },
+      {
+        "title": "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT",
+        "text_sha": "5104b6021db67c77fce1d44cc273981413e4934c7d6c6b13ff5fd19b0342c9a9"
+      },
+      {
+        "title": "HOSPITALITYINVESTORSTRUST,INC_04_07_2014-EX-10.26-FRANCHISE AGREEMENT",
+        "text_sha": "6176f1cee9f133405d22f2527b7ad9ffb20b9d9f54f1efbdbe503bf10ab323c8"
+      },
+      {
+        "title": "GOLDRESOURCECORP_12_11_2008-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "59f014b161535bcddc1a2ffe6b2f62074433a6de41086bd57f4c173d3a68ce33"
+      },
+      {
+        "title": "MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT",
+        "text_sha": "088339251945c646c7ec2af3031a089d87ad990db15c850b55650f312afadde2"
+      },
+      {
+        "title": "FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement",
+        "text_sha": "70c6d5590b5b0307446a8498e08d753b771b7aea7a1b04fd32a9668245e8bbba"
+      },
+      {
+        "title": "REWALKROBOTICSLTD_07_10_2014-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "28c33eb44f3eb65b9b3e25359029d5568c690c53d99472fd5b65e3116a8cdc48"
+      },
+      {
+        "title": "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT",
+        "text_sha": "484f2c4382579c36524bab2cffd1ea915db7ad0b6cb3d9a311cc1a7585da6466"
+      },
+      {
+        "title": "CybergyHoldingsInc_20140520_10-Q_EX-10.27_8605784_EX-10.27_Affiliate Agreement",
+        "text_sha": "34c5b229d7ce0f4d3098794292b898bf930cc0ec7421c6eb7682d97795ffbd7d"
+      },
+      {
+        "title": "MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum",
+        "text_sha": "8b0d7b6629f0197082d27fe899f510389956948932e429077c6f2cba99d168b0"
+      },
+      {
+        "title": "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+        "text_sha": "d6a0410080ca9bb4329645711092a7cee1494fede7cd23dd2d6dac5543ae6d79"
+      },
+      {
+        "title": "ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement",
+        "text_sha": "1508376aa84f816271eccfec291433f64420b27642ebe6a61746a9d62c155fc4"
+      },
+      {
+        "title": "PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement",
+        "text_sha": "d5ed56c4667bcdeb8d780285936a39c32bd9cbff301a8853e91feef27b03c149"
+      },
+      {
+        "title": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+        "text_sha": "9f64d0c7797b9432a98fa9242f143d23bdd309408127f3dc831f9ad4b4b23e83"
+      },
+      {
+        "title": "EmbarkComInc_19991008_S-1A_EX-10.10_6487661_EX-10.10_Co-Branding Agreement",
+        "text_sha": "f736a72aa19553ac72512afcc5c3d2181ef1e7b3ceb7fec91267105fabba7127"
+      },
+      {
+        "title": "BLACKBOXSTOCKSINC_08_05_2014-EX-10.1-DISTRIBUTOR AGREEMENT",
+        "text_sha": "7d66e31ee8cc93a2604f22af48035387602b8973120235c54ce3a0ec57cbb1b4"
+      },
+      {
+        "title": "ADMA BioManufacturing, LLC -  Amendment #3 to Manufacturing Agreement ",
+        "text_sha": "11b68e4a3dd238bf0b63868f19b3d754d7e68e7ed766808777374a2d9f98746b"
+      },
+      {
+        "title": "ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT",
+        "text_sha": "8926efd9da366d9c918456399b7ea7c404dae654d1c2d265984adca88366f7d7"
+      },
+      {
+        "title": "IVILLAGEINC_03_17_1999-EX-10.16-SPONSORSHIP AGREEMENT",
+        "text_sha": "acffe01bcaed76d86c3e30e2213f4922636634076a282533b163d44ebe337964"
+      },
+      {
+        "title": "VIOLINMEMORYINC_12_12_2012-EX-10.14-SPONSORSHIP AGREEMENT",
+        "text_sha": "edec18aba13b256ff7aca85df171f20c69b21f2d148e2c9296787e51e2f0dc09"
+      },
+      {
+        "title": "IntegrityFunds_20200121_485BPOS_EX-99.E UNDR CONTR_11948727_EX-99.E UNDR CONTR_Service Agreement",
+        "text_sha": "f6660ed30636b884da282d9f7886965cde45594beefc2eabc221fefb6e9d7638"
+      },
+      {
+        "title": "SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT",
+        "text_sha": "f14969c5f005e03f5984fdec4a2ff5d59c0e9aba22b43509a72963f7947146a2"
+      },
+      {
+        "title": "CHEETAHMOBILEINC_04_22_2014-EX-10.43-Cooperation Agreement",
+        "text_sha": "f2aee866f8c09c217c71256f9d4b19e4144caf7018ca0a8248d87d9616a18d86"
+      },
+      {
+        "title": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "7d8837ac8980b61f294232a34c8c758d1b42097c4193f5768bc6c05e62dac529"
+      },
+      {
+        "title": "VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT",
+        "text_sha": "1a3f908fc75f0bc4480dd17a2cd2c2a420d5040e3a7657355dfba60c89ea392e"
+      },
+      {
+        "title": "TRANSMONTAIGNEPARTNERSLLC_03_13_2020-EX-10.9-SERVICES AGREEMENT",
+        "text_sha": "cac10038c46673bf50eb2bc2920a370858e5ee1f89ccc1fa6e936024eff396c9"
+      },
+      {
+        "title": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+        "text_sha": "6797a0865d000d99c89c98aeeca02f901d948833cf63e609c696ec822d2311e4"
+      },
+      {
+        "title": "GopageCorp_20140221_10-K_EX-10.1_8432966_EX-10.1_Content License Agreement",
+        "text_sha": "eb5eebfa5fef2b9b3b2c27c3d641e380668802ba635c378f7577aca706d840c5"
+      },
+      {
+        "title": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement",
+        "text_sha": "9b8cd316fad9f678282f3d17fa208b8a5ffa254caa3e50660533e02400234a1a"
+      },
+      {
+        "title": "EcoScienceSolutionsInc_20171117_8-K_EX-10.1_10956472_EX-10.1_Endorsement Agreement",
+        "text_sha": "473f492c7685fff01d3d887d7fc96db9a2e6c9d19e54d929a5cf6485cbf07e60"
+      },
+      {
+        "title": "NETZEEINC_11_14_2002-EX-10.3-MAINTENANCE AGREEMENT",
+        "text_sha": "2cfa20e24a1c912c6393a62ec15ab980e2dd36115d53314f21f5921b50d7b3ee"
+      },
+      {
+        "title": "SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement",
+        "text_sha": "adf5a55d12e9c1acf16f9c05b996b0f034bd2814694dcb57336b3055770fbf71"
+      },
+      {
+        "title": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "73201790df43e13623ad211e67fa9e5b2b1aae088c6780e2e0ebd96c2ccaedba"
+      },
+      {
+        "title": "PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT",
+        "text_sha": "7e7d430f5c8e349dece2597c13acca0615951ddcc2cbb64dc0ffc46b45922ba1"
+      },
+      {
+        "title": "Apollo Endosurgery - Manufacturing and Supply Agreement",
+        "text_sha": "5a95232a6effac5d215bf6b3ddd0b92a1984c661b30a1a37c5f8e86744d06f20"
+      },
+      {
+        "title": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT",
+        "text_sha": "6ca69eff4824b6a92410b94df7de3bdf89c2f106d7bd63351c888c6e3b100639"
+      },
+      {
+        "title": "VIRTUALSCOPICS,INC_11_12_2010-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "81f68a47858ab8669b6eb9dcdbb38644686cc8fb18797ddf4436fd7947feb3a9"
+      },
+      {
+        "title": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement",
+        "text_sha": "7f8e9a92355ed7149b4d141c8fdc1052967c23d95c5f591afb0b4098f8afa8c6"
+      },
+      {
+        "title": "MOELIS_CO_03_24_2014-EX-10.19-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "8c27df3f405e5ee3deeeff3d76d0b6c83d4dcfd0a75669901067d60aa716374d"
+      },
+      {
+        "title": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT1",
+        "text_sha": "602ec48ea612fce5c93a54ea183381d66a2ecb3e3a410be8c836cd2d2af40462"
+      },
+      {
+        "title": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR",
+        "text_sha": "e55abdf40fb45b13eba60b426c53a9f42ad9b69f609233ec8c32890202babdd5"
+      },
+      {
+        "title": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4",
+        "text_sha": "fa7ecde45d475c849a366071b6d0c47d1bc1c612aaede3d0bcdd83b0e6115ffa"
+      },
+      {
+        "title": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2",
+        "text_sha": "61e7228848045d33083582a4471f618d1eba7bd8830516493d778c5839e481e2"
+      },
+      {
+        "title": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement3",
+        "text_sha": "53d08addc6131d16212a830e5881b3a0fdabb10afda4b5d43669987e0508df58"
+      },
+      {
+        "title": "MetLife, Inc. - Remarketing Agreement",
+        "text_sha": "8faa1079b781c25bc809ca1f026457dbdf58e045c7519cb66837540171eb9921"
+      },
+      {
+        "title": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+        "text_sha": "2914103cff85f2fe351d73b952063533777d6537cd137a1c9acec840990d7a7c"
+      },
+      {
+        "title": "VertexEnergyInc_20200113_8-K_EX-10.1_11943624_EX-10.1_Marketing Agreement",
+        "text_sha": "9579e174f9d153c63607fadf7509a9053308d005c8ba03149129ee85ef84f6c6"
+      },
+      {
+        "title": "ExactSciencesCorp_20180822_8-K_EX-10.1_11331629_EX-10.1_Promotion Agreement",
+        "text_sha": "6f479cf6179a2e3527461d1ee7e7d101fb55ca1679990f4d0c4de6a13376d95e"
+      },
+      {
+        "title": "ROCKYMOUNTAINCHOCOLATEFACTORY,INC_12_23_2019-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "1eae59bca3e90dbb1e4dc488aa609cc7b8f827cff10f01a658e26d7eb08dee12"
+      },
+      {
+        "title": "EmmisCommunicationsCorp_20191125_8-K_EX-10.6_11906433_EX-10.6_Marketing Agreement",
+        "text_sha": "8ded5310d5e02463eaa7c50d3002dfeab6d50aa07efed315be479877b1c20941"
+      },
+      {
+        "title": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement",
+        "text_sha": "26ab5245a7ee95473e04362af21c1c447042756846aa98287bbe33f8bc520d8b"
+      },
+      {
+        "title": "VNUE,INC_07_10_2015-EX-10.1-SPONSORSHIP AGREEMENT",
+        "text_sha": "3951025c5336985377f087a37f0ad7350e68db6cc976e273a0c800cc7a62485f"
+      },
+      {
+        "title": "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1)",
+        "text_sha": "6d84909d282a2a2382d04afd31067b93e8b47e35797a14e3bc8538f5a165ae07"
+      },
+      {
+        "title": "ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "7370c2c37ac37f2ee1ae54d61b2570ca0ad11768d0eea643c4a9f4689296f576"
+      },
+      {
+        "title": "URSCORPNEW_03_17_2014-EX-99-COOPERATION AGREEMENT",
+        "text_sha": "979a796a526b679b148c301a26997340966aebf756645f313ac91afa04453bba"
+      },
+      {
+        "title": "GarrettMotionInc_20181001_8-K_EX-2.4_11364532_EX-2.4_Intellectual Property Agreement",
+        "text_sha": "a1a4941c342d362278841ddbd5e51998cae8a5fb18d8991d163e15fc7cd31326"
+      },
+      {
+        "title": "ARMSTRONGFLOORING,INC_01_07_2019-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT",
+        "text_sha": "e91881e128d7a9af67a1c2e854ee3987968d6ca819386bb5f74cb28bf78fd897"
+      },
+      {
+        "title": "MEETGROUP,INC_06_29_2017-EX-10.1-COOPERATION AGREEMENT",
+        "text_sha": "db1366e52525b078d3fa435d937dcd17873476f3870651f74113044e2f48af2f"
+      },
+      {
+        "title": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT",
+        "text_sha": "f26097f1368006e0111a6257df32217c7a738cf0bc854272cc80c230c402c46e"
+      },
+      {
+        "title": "TURNKEYCAPITAL,INC_07_20_2017-EX-1.1-Strategic Alliance Agreement",
+        "text_sha": "686c3aebccf7adf38aa1cb738b9a6af72fcb588bab0eb33ba3f335fb64275554"
+      },
+      {
+        "title": "CHAPARRALRESOURCESINC_03_30_2000-EX-10.66-TRANSPORTATION CONTRACT",
+        "text_sha": "9b65995f7f1dc05c94d6a1a5c58f62fce9ffe8e05f1aa36b0e16f64639d66aae"
+      },
+      {
+        "title": "FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement",
+        "text_sha": "d8926e3d116a916d98fc68409e79557e6c3f7e2872ee0f06c7c65b567504be25"
+      },
+      {
+        "title": "ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement",
+        "text_sha": "3b79ce4c20fcfa943eacd3126e38c1bf3e16ab3a1247944e3f267942e40dcad9"
+      },
+      {
+        "title": "NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement",
+        "text_sha": "90caec9f7308f65d60c44b9fda72280d835ced6853897abe0c9728393d163a0b"
+      },
+      {
+        "title": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement",
+        "text_sha": "3987a2b91a8051230c68550deb8ccfedc5bb0306deced9e4f6723b7957bfd6e2"
+      },
+      {
+        "title": "VERSOTECHNOLOGIESINC_12_28_2007-EX-99.3-INTELLECTUAL PROPERTY AGREEMENT",
+        "text_sha": "eeff1fba1fd4bae58336767322cea4812b9aa00f9638240bfdeaad48521c3e13"
+      },
+      {
+        "title": "JOINTCORP_09_19_2014-EX-10.15-FRANCHISE AGREEMENT",
+        "text_sha": "b9bfc939cbd70fc74dffae40bc5f6ad852ef65f781957519b7e0ab46fb09b4e2"
+      },
+      {
+        "title": "EhaveInc_20190515_20-F_EX-4.44_11678816_EX-4.44_License Agreement_ Reseller Agreement",
+        "text_sha": "a9782053600c658a23cbefbd79da801ef80c2f08321bc281707d2b2a59b665b4"
+      },
+      {
+        "title": "BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT",
+        "text_sha": "787f95ba57e40d819a1c452b375793e06ee100ef9ade0095226704cb8c56fd0b"
+      },
+      {
+        "title": "NeuroboPharmaceuticalsInc_20190903_S-4_EX-10.36_11802165_EX-10.36_Manufacturing Agreement_ Supply Agreement",
+        "text_sha": "034d81d7a097e67089118b5434cb0d408c27d754d065b3924178fd64db0c22e5"
+      },
+      {
+        "title": "BUFFALOWILDWINGSINC_06_05_1998-EX-10.3-FRANCHISE AGREEMENT",
+        "text_sha": "df0078b6faa5f43c8ce5c1c6507f0fcf38bea0f7e5ea65c4eb498a95a4b022c4"
+      },
+      {
+        "title": "DRKOOPCOMINC_04_21_1999-EX-10.28-SPONSORSHIP AGREEMENT",
+        "text_sha": "d3cbb2d6553ac3bf1e7d176821f03b6dc5dc4d036df5855196caab587664bf3a"
+      },
+      {
+        "title": "TubeMediaCorp_20060310_8-K_EX-10.1_513921_EX-10.1_Affiliate Agreement",
+        "text_sha": "a9b672c0f8ab9aff8b217cdd438cd27cc279a833fe07988fa9f19bb9d2254a7a"
+      },
+      {
+        "title": "VitalibisInc_20180316_8-K_EX-10.2_11100168_EX-10.2_Hosting Agreement",
+        "text_sha": "26217927c4994b9cc6b64239e2fc082422539bf2cc9f370aa937dc193bd38465"
+      },
+      {
+        "title": "ENTRUSTINC_07_24_1998-EX-10.5-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "db12edc5a769e4ea100d36c03d1aede0de6d12370fa3c10904153cfbf9fa0f6b"
+      },
+      {
+        "title": "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT",
+        "text_sha": "989443ac3dd844c88686e3bbdfd0c8d35e9a69972c89f4bfaf60691b647e414f"
+      },
+      {
+        "title": "AULAMERICANUNITTRUST_04_24_2020-EX-99.8.77-SERVICING AGREEMENT",
+        "text_sha": "363085d86d7902f44662a09ba7f69aa910edbbf20e20f3240ea5945b93dc37fc"
+      },
+      {
+        "title": "Antares Pharma, Inc. - Manufacturing Agreement",
+        "text_sha": "bb9118863fc118890fda224d5aa7c3b955184a3f7e7bb440fd8be40c054bc375"
+      },
+      {
+        "title": "PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement",
+        "text_sha": "a17f52b4a6f6dc919038bcaf9d4989d51b5cd87c10c56b9c84cb66049609521f"
+      },
+      {
+        "title": "BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT",
+        "text_sha": "ad12aa67234654fc4b3543618115f0abc184a34a53d4f0aebe622a102cf9cab3"
+      },
+      {
+        "title": "FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement",
+        "text_sha": "51267ce0c3e4ac1d11d57cd2ff28acba6fe99386c4b1e534c470e5e5eafb5fd7"
+      },
+      {
+        "title": "MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "c63e34acb5d844bcf95fd0eb0c5d7756c964c4287f6677f8265d641f23bb693c"
+      },
+      {
+        "title": "LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement",
+        "text_sha": "88a978532a0ab1d8dab225d6b2ca4d08f194957107b0ee9de79ab42acfc6e007"
+      },
+      {
+        "title": "ATHENSBANCSHARESCORP_11_02_2009-EX-1.2-AGENCY AGREEMENT , 2009",
+        "text_sha": "179d86399256159d8d4e4bd119ed5b5b7643406991b7980b04ca51c835bf7b1f"
+      },
+      {
+        "title": "SPRINGBANKPHARMACEUTICALS,INC_04_08_2020-EX-99.A-JOINT FILING AGREEMENT",
+        "text_sha": "99da18c33f9b73b3b30407a08d66a98898eb5d969cc865cbbbd6b1786753d66d"
+      },
+      {
+        "title": "NETGROCERINC_07_31_1998-EX-10.15-SPONSORSHIP AGREEMENT",
+        "text_sha": "6afddc5aa974fae86e786ac55065428e7d5b9278e2ac420c014d5316e46c3148"
+      },
+      {
+        "title": "ZONDWINDSYSTEMPARTNERSLTDSERIES85-B_04_03_2006-EX-10-MANAGEMENT AND MAINTENANCE AGREEMENT",
+        "text_sha": "c4067b09fc403ea4327a03a6330f1b3c0b803848086bee80b916ccecbc7c53ad"
+      },
+      {
+        "title": "ArcaUsTreasuryFund_20200207_N-2_EX-99.K5_11971930_EX-99.K5_Development Agreement",
+        "text_sha": "ae5ec2e70b26d03ecd55e338ff486fb9196272ed3ab9b58a9976e44e25091257"
+      },
+      {
+        "title": "VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT",
+        "text_sha": "b606b8d40963e92298e759b59ad6b2b25d6566e517371079bce5d6adfb668810"
+      },
+      {
+        "title": "ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT",
+        "text_sha": "e6bbb62a2ece628b8744fc21357cb9b41eb5ec05fa432541bb327c1048dbc5a3"
+      },
+      {
+        "title": "NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement",
+        "text_sha": "0f4fb0a4d74fa6df17ad0c0766364e60ae436301f004a9ecff3f402e1d335b61"
+      },
+      {
+        "title": "SPORTHALEYINC_09_29_1997-EX-10.2-10-ENDORSEMENT AGREEMENT",
+        "text_sha": "68ba3f852a3c7a1fc47cb2a1fb5e31a8df6d7898e8101ab4e53729f6a82ac067"
+      },
+      {
+        "title": "UAGHINC_04_14_2004-EX-10.18-MAINTENANCE AGREEMENT",
+        "text_sha": "96b014697bda83af6447f034337537c1caa17132a855b9b3e5db52b8b2dc1021"
+      },
+      {
+        "title": "ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement",
+        "text_sha": "63297f5aca0ccc550447b051307425a5a43e6ef24a1ff6d8cd0d780eb8b367e5"
+      },
+      {
+        "title": "RevolutionMedicinesInc_20200117_S-1_EX-10.1_11948417_EX-10.1_Development Agreement",
+        "text_sha": "96de8e07716b16d07dd2caa18d0c65f5157cb4b5e18e5f09c261d3b41a6687af"
+      },
+      {
+        "title": "NlsPharmaceuticsLtd_20200228_F-1_EX-10.14_12029046_EX-10.14_Development Agreement",
+        "text_sha": "6ae76d04235cb51d9f85f0ebd0039e38fb065949f07cbdcb98bc1ca4394927b5"
+      },
+      {
+        "title": "KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT",
+        "text_sha": "ffb194c52f5fc1b2880f0d82b97561236c3ef5072c30d1ecb99e5e509f8e7c38"
+      },
+      {
+        "title": "IbioInc_20200313_8-K_EX-10.1_12052678_EX-10.1_Development Agreement",
+        "text_sha": "89f6d54e32a8aabdf11ac693a4487a099a27bfdab66461b2a85a636b80ac50d1"
+      },
+      {
+        "title": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "83fab0289e2b39418e2c1df5c60f882f35d1b98c751cf2964c4a1688e9fed309"
+      },
+      {
+        "title": "JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT",
+        "text_sha": "b290a0571166d56ac3cbed7648c4951c8e0919e0e57dbdcb554bc883973848b1"
+      },
+      {
+        "title": "BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement",
+        "text_sha": "701f499382cff58905587c297bffeff621efeaf5ba1d58e407d60878d05a0121"
+      },
+      {
+        "title": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
+        "text_sha": "4c8385a18379d95ef175e14287b0d2c3b2302cbcf238a1007a6e2aa17686a310"
+      },
+      {
+        "title": "IpassInc_20181203_8-K_EX-99.1_11445874_EX-99.1_Reseller Agreement",
+        "text_sha": "a9ad844ae71a474a728cac8710a9ffbcfc6f84de5da7db112ffe53a818517871"
+      },
+      {
+        "title": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT",
+        "text_sha": "0cf0b62420f84759eb9695a4f81449de06ca624508fff12cbe5edd6ebd23eb0e"
+      },
+      {
+        "title": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
+        "text_sha": "65e1a04ac5d43e685033f1e0b62248e982a9f13d2d1901b4b90afda8497b7ce2"
+      },
+      {
+        "title": "UNITEDNATIONALBANCORP_03_03_1999-EX-99-Outsourcing Agreement with the BISYS Group, Inc.",
+        "text_sha": "0666af149395cdef960162d6f52b367c634cc1c561c9b730a428ab3678bcb6cc"
+      },
+      {
+        "title": "NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement",
+        "text_sha": "d19dcd472f541ea13d20c442be57c9c2924c251b893ddab7ff5ff834c5418239"
+      },
+      {
+        "title": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+        "text_sha": "833ab9c5780809456799ad0679d99d80b2673eac4ed214e8fc8efcbac93d3ea9"
+      },
+      {
+        "title": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement",
+        "text_sha": "a74b2c8a18875fdb30433ae2eec4554268acd31d1b1eedfd09e42bd4a93a4750"
+      },
+      {
+        "title": "XENCORINC_10_25_2013-EX-10.24-COLLABORATION AGREEMENT (3)",
+        "text_sha": "d648800f303ab8d929f9f01530bdeb4dd06380cb9d26053ec63747990912aad8"
+      },
+      {
+        "title": "DYNTEKINC_07_30_1999-EX-10-ONLINE HOSTING AGREEMENT",
+        "text_sha": "277ae69a4bc7a06feb1329faaeae6927c1ad30b94df5cff2bcd57b8e775f5233"
+      },
+      {
+        "title": "QuantumGroupIncFl_20090120_8-K_EX-99.2_3672910_EX-99.2_Hosting Agreement",
+        "text_sha": "04bf8b232136e7ace87be6d3f9991ba708a065ea5c0cd9d0df0ccec397a76aaf"
+      },
+      {
+        "title": "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement2",
+        "text_sha": "2587ab62de04722d372b1d54be6de3ae1d0843700b07a3f3e5a5dcfe2d7551e5"
+      },
+      {
+        "title": "SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT",
+        "text_sha": "d21c435e454a9a7c2cdba36156c66ce404af99770092ceb355087bb76e90e1cd"
+      },
+      {
+        "title": "COOLTECHNOLOGIES,INC_10_25_2017-EX-10.71-Strategic Alliance Agreement",
+        "text_sha": "0216aa0eecdeffb82b0d0394bdca16d674aec37106bcea548fdc8af30a2cb5b3"
+      },
+      {
+        "title": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement4",
+        "text_sha": "3aa53a164c413c00bf5dccf7b64d88a61318e45867cee1decaeb250d96efc486"
+      },
+      {
+        "title": "MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT",
+        "text_sha": "1d11be9113a72be19abc4cee56ad6fb28eac21575c896b93668b9f133384066d"
+      },
+      {
+        "title": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment",
+        "text_sha": "39cc107810f966078546c91072c49fb752df6495e3da33509ed3197411ba8d42"
+      },
+      {
+        "title": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
+        "text_sha": "9e0b301eca572aec0e24ebd757b360127938cfc67ba7fa19684357d4b572de43"
+      },
+      {
+        "title": "BELLRINGBRANDS,INC_02_07_2020-EX-10.18-MASTER SUPPLY AGREEMENT",
+        "text_sha": "c17274760731b9e9d44e2a8b48fa4a3ecf4bcd6d184b9db6bbebc36331d8df36"
+      },
+      {
+        "title": "ACCURAYINC_09_01_2010-EX-10.31-DISTRIBUTOR AGREEMENT",
+        "text_sha": "15649794e29cb0d31c26f9bd4e4210eba4bb9d33a0061a3abcef71b84f3dd098"
+      },
+      {
+        "title": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement3",
+        "text_sha": "6788c24ec3d3437cb7dff2952992542cd5ba20ec106107581e2e417bc03f4948"
+      },
+      {
+        "title": "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement",
+        "text_sha": "55902cc342e28290f778e36d77f5deadccb8700660c7fe4e4a7ed24db9db8792"
+      },
+      {
+        "title": "SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT",
+        "text_sha": "51304df6387ade20e98a4c5cb960bc82dfb6e4bddb90a2168c1ff7ba628fb85b"
+      },
+      {
+        "title": "ReynoldsConsumerProductsInc_20200121_S-1A_EX-10.22_11948918_EX-10.22_Service Agreement",
+        "text_sha": "90438846cc533c417ae8fe9648c8bd56b00759d6fe4444b27536df1570db1124"
+      },
+      {
+        "title": "CHINARECYCLINGENERGYCORP_11_14_2013-EX-10.6-Cooperation Agreement",
+        "text_sha": "574042102c1073dba0a76dd3775a0a7b9a9e51c3cd9fa51e96eabdbfc424e4dc"
+      },
+      {
+        "title": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT",
+        "text_sha": "303d0bc28aeb99dc41c10a9e49a5726f30c03ec34c291938d599ff325bb62787"
+      },
+      {
+        "title": "PerformanceSportsBrandsInc_20110909_S-1_EX-10.10_7220214_EX-10.10_Endorsement Agreement",
+        "text_sha": "1e12ac85dcd3be09089c58060bf427246d76bc3ddb56947fac80af76c1b68fcc"
+      },
+      {
+        "title": "ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Branding Agreement",
+        "text_sha": "d023421463d032999ed306a028b967737f1ead733e1a4c3eaca23e6d9582f9ce"
+      },
+      {
+        "title": "TodosMedicalLtd_20190328_20-F_EX-4.10_11587157_EX-4.10_Marketing Agreement_ Reseller Agreement",
+        "text_sha": "1374da7aa76f1c99dc9e6dc69856dffb22828e20cddbe1cc0d2e3d06d50443ad"
+      },
+      {
+        "title": "TICKETSCOMINC_06_22_1999-EX-10.22-SPONSORSHIP AGREEMENT",
+        "text_sha": "dac58ff545d35dfda9923073304938901ad4c4ee3aea5ab0a31360dfffadc56b"
+      },
+      {
+        "title": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement3",
+        "text_sha": "8436ac7e8bcff1002144036b6c6e90ebae339ca72d628cc195c4760a920b5dc4"
+      },
+      {
+        "title": "CcRealEstateIncomeFundadv_20181205_POS 8C_EX-99.(H)(3)_11447739_EX-99.(H)(3)_Marketing Agreement",
+        "text_sha": "47532513537fa63e4b27892d95a60b7827ed0075bb3ec518450a4448e5461843"
+      },
+      {
+        "title": "EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement",
+        "text_sha": "d466aa5798e1c75e532ed641f5f377f3385855039dda38fbe61ff0e815dfc0b0"
+      },
+      {
+        "title": "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement",
+        "text_sha": "faac3bcdefbdd40ffb3257c553294f0618949d767e054bb5fb5b3445ad10b9f2"
+      },
+      {
+        "title": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part2",
+        "text_sha": "0fe4ac6370f2ad8d83fe4863605be8fd97dd84b86545bd67f0a5b9694c0e5f6b"
+      },
+      {
+        "title": "GentechHoldingsInc_20190808_1-A_EX1A-6 MAT CTRCT_11776814_EX1A-6 MAT CTRCT_Distributor Agreement",
+        "text_sha": "8be21772b8df8a36b6cba2bae89031d19ee98bf3466bd85b01b7e3a4fa650414"
+      },
+      {
+        "title": "GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT",
+        "text_sha": "da1c79a137b07dd76d09bec4e1f313b317a02a8a6a88fb0b6ca1a9ccb915f0b4"
+      },
+      {
+        "title": "ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT",
+        "text_sha": "a966c819d0c9185f0876d98f9fe906eb59afad424eef67235845e2ed0df3d8e2"
+      },
+      {
+        "title": "StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement",
+        "text_sha": "e62fd80c1d4dfddc1262ed75ce490070f1d4965d77aa8769bd6dd1fbcca39a70"
+      },
+      {
+        "title": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
+        "text_sha": "b54d00f5e0b89a24a572c9ffd6a76a2be723be50aa63ed735aec2609875b4531"
+      },
+      {
+        "title": "CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement",
+        "text_sha": "19ef39ff74c1a01e41e9182086707a315b9aab225a6aeb95e48df2c4e3f4b057"
+      },
+      {
+        "title": "TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT",
+        "text_sha": "7abcc6fcf7ba203033e85ca9712297e40e074eaed92a390f404847b8bb03e0f6"
+      },
+      {
+        "title": "AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT",
+        "text_sha": "0a630033730d4bf6b4da4440c212934ed03db1f06fe93c47a12ba8a84aef587c"
+      },
+      {
+        "title": "QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT",
+        "text_sha": "7c808a6d33b31c8967b7243e1e2d3130ac5ecc8fea7b91da2053d58bd97c7697"
+      },
+      {
+        "title": "ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement",
+        "text_sha": "eaaad922ba168cfd41d087f2aa22b0662b9f4f0005b7b2af04c406553bbd518a"
+      },
+      {
+        "title": "TELKOMSALTD_01_30_2003-EX-10-LICENCE AND MAINTENANCE AGREEMENT",
+        "text_sha": "8cd36c85c277dae0ac1ec516d8dfd1e134725652e2a0cfa2d88fbac5a818a72f"
+      },
+      {
+        "title": "LOGANSROADHOUSEINC_03_27_1998-EX-10.17-SPONSORSHIP AGREEMENT",
+        "text_sha": "02d2b6497bae259d283c6dcde63bc4a6bb495c04dec1eba4c3f879a219816fb2"
+      },
+      {
+        "title": "ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT",
+        "text_sha": "354889db116bc731dd92ea580687d974bafff5ac1fc89881dcafdffd3f285b7a"
+      },
+      {
+        "title": "Microgenics Corporation - Collaborative Development and Commercialization Agreement",
+        "text_sha": "c6e86687ae3c6876810fa3b8521255ddb15afb40d40365a9aab3a0510a3ff9d4"
+      },
+      {
+        "title": "LECLANCHÉ S.A. - JOINT DEVELOPMENT AND MARKETING AGREEMENT",
+        "text_sha": "ac70ccb2bd971f660f80d11945f1f2865abc7d20156b16622f391b098f5f8377"
+      },
+      {
+        "title": "MACY_S,INC_05_11_2020-EX-99.4-JOINT FILING AGREEMENT",
+        "text_sha": "2f1e7f7eb2aa0ee0d2de4976b8ceccccf618e24a4ea57bb8f75dd33c96477dac"
+      },
+      {
+        "title": "VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT",
+        "text_sha": "e8097c9fd4986aa6271ea0a093dc10dfc146c13acfbb8eecfad761cd7b110583"
+      },
+      {
+        "title": "KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement",
+        "text_sha": "4e32937500fabf8957ed369ed24d56717557b28386d0d2a49c5d3f9b6d6dd904"
+      },
+      {
+        "title": "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT",
+        "text_sha": "6e42540b2f82944c1cfb301770408f30a5c6f93a2b70fb81f69a23b70c4b4e3c"
+      },
+      {
+        "title": "TALLGRASSENERGY,LP_02_20_2020-EX-99.26-JOINT FILING AGREEMENT",
+        "text_sha": "52b100fe7a1a342de0ab20f8f6fcaca59d6f2deadd53f07274d4ac76ae4cf632"
+      },
+      {
+        "title": "EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement",
+        "text_sha": "bb7d51583365ea13f86f356b40dfbb0660ec12e136d400867de489a86b4e4ac6"
+      },
+      {
+        "title": "ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT",
+        "text_sha": "45845da7469bbda5b8901f477bd67ecdbcf3b4a90283fef9d3d44822a3953219"
+      },
+      {
+        "title": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+        "text_sha": "37dd9460bc1681f83ff60fed85a7c9bd4535ccb4082666b8f880b87312e133ca"
+      },
+      {
+        "title": "RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT",
+        "text_sha": "8096c20dc545d15c948849a677524b14bb16050a3abaa8072c34ab58a3df7b9c"
+      },
+      {
+        "title": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement1",
+        "text_sha": "ab3ecf2ccfa9f4951f55dbc5cea7d46db776e5617084b82d148285047546ae68"
+      },
+      {
+        "title": "EUROPEANMICROHOLDINGSINC_03_06_1998-EX-10.6-DISTRIBUTOR AGREEMENT",
+        "text_sha": "d1eaa033835a8475ea7fa7967d9a13431787b35047dc9f8fe1b5ed593f1a03a5"
+      },
+      {
+        "title": "InnerscopeHearingTechnologiesInc_20181109_8-K_EX-10.6_11419704_EX-10.6_Distributor Agreement",
+        "text_sha": "83b20e36c24c3b94dd4a1ca94be053df96385fcde52e5cd5d3215db9cf863ea6"
+      },
+      {
+        "title": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement2",
+        "text_sha": "35d1c1c3e5f62d52dc5dfa3fc71a4fc1dce6612323b50cf9ca6436649511cb0a"
+      },
+      {
+        "title": "FIDELITYNATIONALINFORMATIONSERVICES,INC_08_05_2009-EX-10.3-INTELLECTUAL PROPERTY AGREEMENT",
+        "text_sha": "8d9bd4d7683748cbdaac1761714a1ea6c04e4d4785499ff1b3fcc9ad1c905fb9"
+      },
+      {
+        "title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT",
+        "text_sha": "5e1d06b08717ecad7d5bdb79bf03ec3c3ca9f3504d5da645fb6a1706df65eb8e"
+      },
+      {
+        "title": "LinkPlusCorp_20050802_8-K_EX-10_3240252_EX-10_Affiliate Agreement",
+        "text_sha": "4ba27447b11ec4f8acaf06528245c49a6d2572c8cdce6d8c32b29f044e606a98"
+      },
+      {
+        "title": "PROLONGINTERNATIONALCORP_03_23_1998-EX-10.16-SPONSORSHIP AGREEMENT",
+        "text_sha": "ccc44499924c56f29e6da0c911734e308c4862221bb19d2754ff3cbb75fa7e4f"
+      },
+      {
+        "title": "VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT",
+        "text_sha": "ac54cf1820e5268673d63d05cf87c064664ac5b40509fa3c3265155d0bcf71a4"
+      },
+      {
+        "title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT",
+        "text_sha": "e500c99536303e34cdf7bc4f16b4099def654600d1dc36ca064d37bbd54dc015"
+      },
+      {
+        "title": "HOLIDAYRVSUPERSTORESINC_04_15_2002-EX-10.13-ENDORSEMENT AGREEMENT",
+        "text_sha": "78da5301cdcf97383bf73fa77fb4e69e845a47a69a253dd8de3f639074fc79ac"
+      },
+      {
+        "title": "NATIONALPROCESSINGINC_07_18_1996-EX-10.4-SPONSORSHIP AGREEMENT",
+        "text_sha": "2700f81bfa26ccbf9c5a34fa5736042eab6f2dd4b88e93c0a5c1280666b58d6e"
+      },
+      {
+        "title": "PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement",
+        "text_sha": "ec832baff4230450431d5040f22c94edd7229691046a167ebc018e4cf1b86fc8"
+      },
+      {
+        "title": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT",
+        "text_sha": "3fb75f9fdf890d0c45869cc8ee46e75c1b493e1dfca45dcadca00100a9a1a3c0"
+      },
+      {
+        "title": "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT",
+        "text_sha": "2919affb1b05781d3905edb56786b960bbad893fd38f1822829b3959569fbe8e"
+      },
+      {
+        "title": "MARSHALLHOLDINGSINTERNATIONAL,INC_04_14_2004-EX-10.15-ENDORSEMENT AGREEMENT",
+        "text_sha": "ddab35df42177e1362d3415729fc1de785d0ea3e0296c9a109872bb973a8ac50"
+      },
+      {
+        "title": "LUCIDINC_04_15_2011-EX-10.9-DISTRIBUTOR AGREEMENT",
+        "text_sha": "28df05fab66aa233d931e744da3989a0a6d7e851a8da202f2116c6038181e222"
+      },
+      {
+        "title": "SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT",
+        "text_sha": "ced79400133c6cd760717b7ecc226453aa19fb2dc072b7f93f533fa7bbf2b5ec"
+      },
+      {
+        "title": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement2",
+        "text_sha": "5379d8792d78154ad06a5eb20af97dd4f5fa6267c7c593af40bf21bbae910553"
+      },
+      {
+        "title": "HealthcentralCom_19991108_S-1A_EX-10.27_6623292_EX-10.27_Co-Branding Agreement",
+        "text_sha": "71975106c14d90ed9aace31a5b4d6ca249b19465c36a13a1b82204521fa4f7bb"
+      },
+      {
+        "title": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
+        "text_sha": "8f95a4a52b18a94914023738055ff657ae1b9bd9e552d5a4f5814431b5444d42"
+      },
+      {
+        "title": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+        "text_sha": "f286b0aeb9b6ae123d6de5ec938f7a886c680e2293ddb940eb25a6664b43b811"
+      },
+      {
+        "title": "FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION",
+        "text_sha": "4f6b8fb5d532c0d3f6daa65b2b29db11ee8b4433840eb5350f4e5fdeefe55571"
+      },
+      {
+        "title": "ReedsInc_20191113_10-Q_EX-10.4_11888303_EX-10.4_Development Agreement",
+        "text_sha": "2bd2b152953fac10c3f78beda703389ec36f227cc076d8d942090fbee8cc6572"
+      },
+      {
+        "title": "VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT",
+        "text_sha": "063eb95d27617206a78d52b12bdb33992fd12672d8198b1143b3da72f991ce33"
+      },
+      {
+        "title": "BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement",
+        "text_sha": "4ea14d40686c516fc3cdf8a81218106c4c8f44c01a9f43b331df8520c7180bfa"
+      },
+      {
+        "title": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+        "text_sha": "d6129edc296ffa671d66dc7f0443f51aa91cd38781fb01d4ea01c669b9db324a"
+      },
+      {
+        "title": "MERCATAINC_03_09_2000-EX-10.21-SPONSORSHIP AGREEMENT",
+        "text_sha": "67d2f58add131b45b3a152ad16ec5a2d29d443b4dbbd53664fc5d669f98440e6"
+      },
+      {
+        "title": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+        "text_sha": "26ba7fe3e119f4ec5851dbefc584ecf60f26cfb704d9d3b63480afab891c3ae3"
+      },
+      {
+        "title": "CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement",
+        "text_sha": "8ef7c1bed873d8a37c255f9b8a8c990ff28bbeecfdf7ab9ffe5a78492a96d386"
+      },
+      {
+        "title": "DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT",
+        "text_sha": "010d8f7496974720af42365dc32decdc10da0a93152c96e9fc8cb32e782793f7"
+      },
+      {
+        "title": "SightLife Surgical, Inc. - STRATEGIC SALES _ MARKETING AGREEMENT",
+        "text_sha": "1bb313eed8e7dfd637a962da44868cb22749663c99ac3ae116461adec2915a43"
+      },
+      {
+        "title": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+        "text_sha": "525b60fd2de94ecc0eaad9e87172a8b085d1dce0ba5ea50ed670ad681f494253"
+      },
+      {
+        "title": "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement",
+        "text_sha": "0bd74b323ae01be8fbe22f685f5cac6433f75399e1d8fb82f909f171d4e187e4"
+      },
+      {
+        "title": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2",
+        "text_sha": "6d32c1900ac693848abeb5d9ac4fde17730db6f5aa276245f5dded69301cc49f"
+      },
+      {
+        "title": "MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",
+        "text_sha": "b7be2fda3def557f9925c3a12cb1ef2a3879e061236ec29bb24769e8b16ee5f4"
+      },
+      {
+        "title": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+        "text_sha": "c2ee46d74404bc6412dc5f85aeab7b602662a6eaccc30d6a97c1db4d5683546f"
+      },
+      {
+        "title": "GWG HOLDINGS, INC. - ORDERLY MARKETING AGREEMENT",
+        "text_sha": "2e8e4fcb9480b60e0aecdf72db1d888c0c64fad47688079166ea1b286ef5b73c"
+      },
+      {
+        "title": "IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT",
+        "text_sha": "c443dc947acea6b6f02a699ae8f7b3df1f1ec9760ccbe2696aee85b270230da4"
+      },
+      {
+        "title": "GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT",
+        "text_sha": "b6d014d0f5182a82ca4d7885178f1187e867d38fb3b6cc38e5d1ed1eafb7bf59"
+      },
+      {
+        "title": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+        "text_sha": "840377556a41673e4e8a29200203e9e84235d614773d3970566c1d214ab879fb"
+      },
+      {
+        "title": "KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "cb471b6a5e3a1a8e7a710fa47bac1831d7bd7f302a186178f1179e67caa13a75"
+      },
+      {
+        "title": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement2",
+        "text_sha": "156303d1a7c0ab0fa5747b313d446253febc1eba6cf2b69c6a07a11a279b7b1d"
+      },
+      {
+        "title": "MidwestEnergyEmissionsCorp_20080604_8-K_EX-10.2_3093976_EX-10.2_Content License Agreement",
+        "text_sha": "5640e624b39ca2a6139096f35fc278f427360f8a849606bfbd9a40dff6db9ac2"
+      },
+      {
+        "title": "BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT",
+        "text_sha": "da74bfc29c95c2ec0ea93740832926c838fa38b90fa728a96f01e92d4270dbc0"
+      },
+      {
+        "title": "OPTIMIZEDTRANSPORTATIONMANAGEMENT,INC_07_26_2000-EX-6.6-DISTRIBUTOR AGREEMENT",
+        "text_sha": "4741ccccbeac08ea4c1c812c1430495962fdb9f53c5a8e35c5528fbf346fc780"
+      },
+      {
+        "title": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "b393c0118192393a7f527d798e50943b2ee5d31c401633bb8e265a86fe686138"
+      },
+      {
+        "title": "GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+        "text_sha": "a96803265a282c8cb9e656b79dedcb5d6098fa1d17dac6c512169351cbd28032"
+      },
+      {
+        "title": "ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT",
+        "text_sha": "87ab56fdfb1e1383295389f3994e4ace18a0c4033e9110f7193b6c95967218bf"
+      },
+      {
+        "title": "MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT",
+        "text_sha": "1bd8cf6cc3d5afdd497a9f2d9a000a0815fcb47fc55a37e8957ef60a779a8ade"
+      },
+      {
+        "title": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+        "text_sha": "ea4efda385a3f5a6a3cfed1f7070ea6e75243fca6e8d4984749e516a9b2d1ac0"
+      },
+      {
+        "title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT",
+        "text_sha": "6947af5e0cc6772b8299809ec4362369562c778568d2e79fce38dae5e398bfcb"
+      },
+      {
+        "title": "WebmdHealthCorp_20050908_S-1A_EX-10.7_1027007_EX-10.7_Content License Agreement",
+        "text_sha": "c5b04f97acbe6a7f4db4d596dd4b3406acf6adcb50331d02e2c234d09f65e18c"
+      },
+      {
+        "title": "BIOCEPTINC_08_19_2013-EX-10-COLLABORATION AGREEMENT",
+        "text_sha": "22aec8d52bca01b5fbcbe02530ac1ceb94b6b99d8dbef3d6911d9f425752a444"
+      },
+      {
+        "title": "HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement",
+        "text_sha": "ac8101b29cc84c4f3b88bdb83aa7b0397cd3573ca6181920ae23e4c494d9a2d3"
+      },
+      {
+        "title": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
+        "text_sha": "105adecda65e422987e2860244bf6f926e202539f389e90de259de10b670bae0"
+      },
+      {
+        "title": "InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement",
+        "text_sha": "aa1a025e98bb0f0677d4f379a46a9d47ef00f0fee64f209ad4629a7088ba63b3"
+      },
+      {
+        "title": "NUVEEN - REMARKETING AGREEMENT",
+        "text_sha": "0ba41efb6775a27d56d3223568541e3b03fd1d822305daf729cfdea9126a747e"
+      },
+      {
+        "title": "DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT",
+        "text_sha": "c54ceac36b6276e04f2262b14d68fe3796deed609a2c7c84deb8b7016ff81e1d"
+      },
+      {
+        "title": "BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT - First Amendment",
+        "text_sha": "48f65cdf37fbcca21e6a7d75e8345e2a389deb963faf369cea9c44dbc2bee6b8"
+      },
+      {
+        "title": "VIRGINGALACTICHOLDINGS,INC_04_08_2020-EX-99.1-JOINT FILING STATEMENT",
+        "text_sha": "5b74b07053e32fec42f249f8e8a552ee7e0f6508339aa4c5eaff3d4164e4015f"
+      },
+      {
+        "title": "VgrabCommunicationsInc_20200129_10-K_EX-10.33_11958828_EX-10.33_Development Agreement",
+        "text_sha": "7d60aabe4b413cdcc56e1d9adc8d6a5e40076cb972f173e6b7adc3b4e85a8452"
+      },
+      {
+        "title": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+        "text_sha": "b0ea586c1feed51a6bd1b7fb62a42e9639f8da3b684dd1f685f6a79be1448c6e"
+      },
+      {
+        "title": "IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business",
+        "text_sha": "0bb56f455322c8c259ed101e7fb57d360e7afce950a78e3bc47162e93606eb30"
+      },
+      {
+        "title": "FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT",
+        "text_sha": "bafdb1d56b57d008264a38e7d7ae7a54b88bcc58259512d0bc4c975d4f711382"
+      },
+      {
+        "title": "VirtuosoSurgicalInc_20191227_1-A_EX1A-6 MAT CTRCT_11933379_EX1A-6 MAT CTRCT_License Agreement",
+        "text_sha": "987ae4c4fdd3dcc72db38c0524cbcdc71be5f3873a89bfd00b3286f184292aad"
+      },
+      {
+        "title": "THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT",
+        "text_sha": "4945376ba8cce1436052f087d323a743f63f8013cf8ab2f08e7a4db073241591"
+      },
+      {
+        "title": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+        "text_sha": "7f821d196ba17a8ec044a5e986afc6ad75f5aa68ca86764880d78ea7ef4cc7c2"
+      },
+      {
+        "title": "SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT",
+        "text_sha": "164921692283c1a180a048155fd49ae415e5cf66fa08184939e3fc9c7720168e"
+      },
+      {
+        "title": "MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT",
+        "text_sha": "b03190d7dafb294e7ff10b7b8e71570496cc5bd08c91428b27c7e4bb51728890"
+      },
+      {
+        "title": "STAMPSCOMINC_06_24_1999-EX-10.18-SPONSORSHIP AGREEMENT",
+        "text_sha": "c4638e06f17c7f2bdf89738397ba229775729db56050546fa2fdbdea911f90bf"
+      },
+      {
+        "title": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement2",
+        "text_sha": "1689053216478e685bd28cddb3a2587159aa89abb530851e9352031b6859e9ff"
+      },
+      {
+        "title": "IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement",
+        "text_sha": "cfb2169baea93e4cdd5c71b0813a33613bcf6ad278ddb90960c5e70b8dce58a6"
+      },
+      {
+        "title": "NEOMEDIATECHNOLOGIESINC_12_15_2005-EX-16.1-DISTRIBUTOR AGREEMENT",
+        "text_sha": "73d3e587c5ea3f1d9e67910dacf01196bad72153ee16db4b40319ddf070f330f"
+      },
+      {
+        "title": "ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement",
+        "text_sha": "1dbb12ffd09cfea59774d43c3a752d0d3c00d4e0add668c6177b1020d96a5125"
+      },
+      {
+        "title": "GlobalTechnologiesGroupInc_20050928_10KSB_EX-10.9_4148808_EX-10.9_Content License Agreement",
+        "text_sha": "0331bb5dbf3e467383640b045ffe294b9dd113fc6856a0b836f46e8f06fca217"
+      },
+      {
+        "title": "ASIANDRAGONGROUPINC_08_11_2005-EX-10.5-Reseller Agreement",
+        "text_sha": "4449012c0dd0c00cd2a90bd1c82dec5b3d380febfac36d1e2c8dd2f4fe4676b9"
+      },
+      {
+        "title": "LEGACYTECHNOLOGYHOLDINGS,INC_12_09_2005-EX-10.2-DISTRIBUTOR AGREEMENT",
+        "text_sha": "7123012e08e0cb88bf8fbdf6b90b7075b543932dad8d5fb3bdc5ad56fb990bbe"
+      },
+      {
+        "title": "IPAYMENT,INC_05_14_2007-EX-10.1-SPONSORSHIP AGREEMENT",
+        "text_sha": "5caa6a4bf02758a73cf8e7feeba3dc4fdb7ab4fb7bba72eaf3c1b86fc9934c78"
+      },
+      {
+        "title": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3",
+        "text_sha": "f20e8a23250d17f5741e27c4210ff806918313bf4570a1bb4f3512b4103a144b"
+      },
+      {
+        "title": "XACCT Technologies, Inc.SUPPORT AND MAINTENANCE AGREEMENT",
+        "text_sha": "1b38c7e7f987d0a67bc2a51523bd00bef5d8179dac26c6f4c219296a12c7e4b4"
+      },
+      {
+        "title": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New",
+        "text_sha": "de08f9205e955c7b599399a4e209ca74f37b0a44c2adff48734862b0fbb1a441"
+      },
+      {
+        "title": "GOCALLINC_03_30_2000-EX-10.7-Promotion Agreement",
+        "text_sha": "0fefce609b0b398f424b5ef439924a5d3d34b0e88b938d8e03b895addedcf0a6"
+      },
+      {
+        "title": "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT",
+        "text_sha": "ab7fd1bd33a0706d5660b373f59d1b04020a6da391c9f5c350185c63e543c149"
+      },
+      {
+        "title": "SONUSCORP_03_12_1997-EX-10.11-SPONSORSHIP AGREEMENT",
+        "text_sha": "6ba168259496deccb5760f91ece7d37bcfe3a142a6764fe3618df512e9b24425"
+      },
+      {
+        "title": "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT",
+        "text_sha": "c6b8485c15a14ac38bd808a09c12aafb335bfe8767ea896f68f34501c3387a3b"
+      },
+      {
+        "title": "BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT (1)",
+        "text_sha": "be20a5235266c86352e896d9e6e18d1b8f96a64d344efe05f5a23c9449d45e13"
+      },
+      {
+        "title": "SFGFINANCIALCORP_05_12_2009-EX-10.1-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT",
+        "text_sha": "4cebfed2e9accb423ec5b20661a1be5a754b2259846b2fdfa93619cd3f14a608"
+      },
+      {
+        "title": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+        "text_sha": "96ffc8b47c4c18a8d9eb5f0dc14635035a0f7ada956c0d124afc56704d6a53eb"
+      },
+      {
+        "title": "ELANDIAINTERNATIONALINC_04_25_2007-EX-10.21-Outsourcing Agreement",
+        "text_sha": "f61ea0fe90e93d43050470eaee6bbc950a41c9102007a88913280bd784b322fe"
+      },
+      {
+        "title": "PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement",
+        "text_sha": "0a9d9eeddc23f2e297d3696cc6ae89056985be713eece6134115251c4c00b893"
+      },
+      {
+        "title": "ON4COMMUNICATIONSINC_07_02_2009-EX-10.1-PROMOTION AGREEMENT",
+        "text_sha": "5d6e725f8a185cf1a942fafb80945a4579fc12ddce08949b2a56d0c20b887895"
+      },
+      {
+        "title": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+        "text_sha": "7f2bdc4c68003b1ac34f2442f80925014a1189af7b96e646057381f450e19885"
+      },
+      {
+        "title": "ENTERPRISEPRODUCTSPARTNERSLP_07_08_1998-EX-10.3-TRANSPORTATION CONTRACT",
+        "text_sha": "170238cc6c4b0a760d903601b60147285ace11af6cf306744103b50c1fd43a53"
+      },
+      {
+        "title": "OTISWORLDWIDECORP_04_03_2020-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT by and among UNITED TECHNOLOGIES CORPORATION, OTIS WORLDWIDE CORPORATION and CARRIER ~1",
+        "text_sha": "3da1223badbd0d41df45bf33588a496c6d9abf566f02a39b94ff31da27d05d4c"
+      },
+      {
+        "title": "NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT",
+        "text_sha": "5ac1c2c4842a7326d2817b2b59c4d0d91e1a10eea8ea5c85ef996ed4f3f23fb2"
+      }
+    ]
+  },
+  "mask": "CLS-only",
+  "filter": [
+    "boundary",
+    "ambiguous"
+  ],
+  "methods": [
+    "global_static",
+    "global_dynamic",
+    "category_aware",
+    "filtered_dynamic",
+    "rtdns"
+  ]
+}

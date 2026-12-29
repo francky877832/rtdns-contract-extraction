@@ -1,0 +1,5 @@
+seed,method,split,aupr
+42,global_static,test,0.6670930726208107
+43,global_static,test,0.6672409662069518
+44,global_static,test,0.6719163207923327
+45,global_static,test,0.6612417527084466

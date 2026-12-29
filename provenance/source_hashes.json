@@ -1,0 +1,26 @@
+{
+  "archived_notebooks": [
+    {
+      "original": "cuad-true.ipynb",
+      "original_sha256": "58539c53f79b98ce75f6970c1816e7b8cffaa401b1ad4ca1248109be038b8e25",
+      "repository_file": "notebooks/cuad-11-source.ipynb",
+      "source_cells_unchanged": true,
+      "outputs_removed": true
+    },
+    {
+      "original": "contractnli-17.ipynb",
+      "original_sha256": "45c16edddc9359e053119047939bb875b7176438a168d5d066d13c7cc77c5f6c",
+      "repository_file": "notebooks/contractnli-17-source.ipynb",
+      "source_cells_unchanged": true,
+      "outputs_removed": true
+    }
+  ],
+  "cuad_archive": {
+    "filename": "CUAD11_FINAL_RESULTS.zip",
+    "sha256": "66da76d9342877638490903811ec87a4ad39c30a0dd85e95d11c17ab7bd75a6a"
+  },
+  "contractnli_archive": {
+    "filename": "CONTRACTNLI17_FINAL_RESULTS.zip",
+    "status": "located on Kaggle; original archive not downloaded or checksum-verified"
+  }
+}

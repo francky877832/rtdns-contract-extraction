@@ -1,0 +1,173 @@
+ALL 24 DEV AND TEST EVALUATIONS
+
+
+    seed            method split      aupr       p80       p90  max_recall  \
+0     42    global_dynamic   dev  0.679992  0.636364  0.288346    0.945726   
+1     42    global_dynamic  test  0.586863  0.476747  0.000000    0.891277   
+2     42  filtered_dynamic   dev  0.707798  0.633086  0.287293    0.938942   
+3     42  filtered_dynamic  test  0.600485  0.471768  0.000000    0.898441   
+4     42             rtdns   dev  0.713294  0.677677  0.308506    0.936228   
+5     42             rtdns  test  0.610076  0.490166  0.000000    0.896755   
+6     43    global_dynamic   dev  0.709797  0.645299  0.309199    0.949796   
+7     43    global_dynamic  test  0.605886  0.492161  0.000000    0.905183   
+8     43  filtered_dynamic   dev  0.712606  0.667043  0.331201    0.948440   
+9     43  filtered_dynamic  test  0.598300  0.501174  0.000000    0.901391   
+10    43             rtdns   dev  0.735431  0.689455  0.482208    0.949796   
+11    43             rtdns  test  0.618112  0.505860  0.000000    0.899284   
+12    44    global_dynamic   dev  0.705117  0.662556  0.301291    0.948440   
+13    44    global_dynamic  test  0.601018  0.484748  0.000000    0.903498   
+14    44  filtered_dynamic   dev  0.709608  0.651138  0.319484    0.949796   
+15    44  filtered_dynamic  test  0.597262  0.460249  0.000000    0.892120   
+16    44             rtdns   dev  0.727434  0.659715  0.337186    0.943012   
+17    44             rtdns  test  0.613912  0.470487  0.000000    0.894648   
+18    45    global_dynamic   dev  0.707850  0.651795  0.339376    0.945726   
+19    45    global_dynamic  test  0.604818  0.501576  0.000000    0.895491   
+20    45  filtered_dynamic   dev  0.716334  0.662597  0.314702    0.940299   
+21    45  filtered_dynamic  test  0.613689  0.500525  0.000000    0.892541   
+22    45             rtdns   dev  0.735231  0.687573  0.325750    0.948440   
+23    45             rtdns  test  0.623346  0.504914  0.000000    0.894648   
+
+    nan_precision_points  macro_aupr  p90_recomputed  training_seconds  \
+0                      0    0.714857        0.288346       2588.950633   
+1                      0    0.624653        0.000000       2588.950633   
+2                      0    0.727129        0.287293       2585.751433   
+3                      0    0.627356        0.000000       2585.751433   
+4                      0    0.731610        0.308506       2882.297601   
+5                      0    0.632591        0.000000       2882.297601   
+6                      0    0.726850        0.309199       2590.899648   
+7                      0    0.637051        0.066987       2590.899648   
+8                      0    0.718965        0.331201       2592.928226   
+9                      0    0.629036        0.064753       2592.928226   
+10                     0    0.756202        0.482208       2885.774581   
+11                     0    0.651753        0.000000       2885.774581   
+12                     0    0.732175        0.301291       2583.675293   
+13                     0    0.635216        0.066660       2583.675293   
+14                     0    0.731028        0.319484       2583.203704   
+15                     0    0.627099        0.000000       2583.203704   
+16                     0    0.745368        0.337186       2885.042243   
+17                     0    0.638607        0.000000       2885.042243   
+18                     0    0.727167        0.339376       2578.747212   
+19                     0    0.632033        0.000000       2578.747212   
+20                     0    0.737734        0.314702       2574.741335   
+21                     0    0.644496        0.000000       2574.741335   
+22                     0    0.750906        0.325750       2872.521122   
+23                     0    0.650013        0.000000       2872.521122   
+
+    probe_seconds  optimizer_updates  
+0        0.000000               2864  
+1        0.000000               2864  
+2        0.000000               2864  
+3        0.000000               2864  
+4      294.182228               2864  
+5      294.182228               2864  
+6        0.000000               2864  
+7        0.000000               2864  
+8        0.000000               2864  
+9        0.000000               2864  
+10     294.871338               2864  
+11     294.871338               2864  
+12       0.000000               2864  
+13       0.000000               2864  
+14       0.000000               2864  
+15       0.000000               2864  
+16     294.641716               2864  
+17     294.641716               2864  
+18       0.000000               2864  
+19       0.000000               2864  
+20       0.000000               2864  
+21       0.000000               2864  
+22     295.039511               2864  
+23     295.039511               2864  
+
+
+FINAL DESCRIPTIVE STATISTICS (%)
+
+
+                           aupr               macro_aupr                \
+                           mean     std count       mean     std count   
+split method                                                             
+dev   filtered_dynamic  71.1587  0.3735     4    72.8714  0.7837     4   
+      global_dynamic    70.0689  1.3931     4    72.5262  0.7353     4   
+      rtdns             72.7847  1.0392     4    74.6021  1.0577     4   
+test  filtered_dynamic  60.2434  0.7623     4    63.1997  0.8377     4   
+      global_dynamic    59.9646  0.8775     4    63.2238  0.5465     4   
+      rtdns             61.6361  0.5697     4    64.3241  0.9187     4   
+
+                            p80                    p90  ... p90_recomputed  \
+                           mean     std count     mean  ...          count   
+split method                                            ...                  
+dev   filtered_dynamic  65.3466  1.5149     4  31.3170  ...              4   
+      global_dynamic    64.9004  1.1030     4  30.9553  ...              4   
+      rtdns             67.8605  1.3612     4  36.3412  ...              4   
+test  filtered_dynamic  48.3429  2.0659     4   0.0000  ...              4   
+      global_dynamic    48.8808  1.0586     4   0.0000  ...              4   
+      rtdns             49.2857  1.6554     4   0.0000  ...              4   
+
+                       max_recall               training_minutes          \
+                             mean     std count             mean     std   
+split method                                                               
+dev   filtered_dynamic    94.4369  0.5539     4          43.0693  0.1251   
+      global_dynamic      94.7422  0.2035     4          43.0928  0.0913   
+      rtdns               94.4369  0.6168     4          48.0235  0.1019   
+test  filtered_dynamic    89.6123  0.4545     4          43.0693  0.1251   
+      global_dynamic      89.8862  0.6592     4          43.0928  0.0913   
+      rtdns               89.6334  0.2203     4          48.0235  0.1019   
+
+                             probe_minutes                
+                       count          mean     std count  
+split method                                              
+dev   filtered_dynamic     4        0.0000  0.0000     4  
+      global_dynamic       4        0.0000  0.0000     4  
+      rtdns                4        4.9114  0.0062     4  
+test  filtered_dynamic     4        0.0000  0.0000     4  
+      global_dynamic       4        0.0000  0.0000     4  
+      rtdns                4        4.9114  0.0062     4  
+
+[6 rows x 24 columns]
+
+
+DEV — PAIRED AUPR GAINS (pp)
+
+
+      RTDNS_vs_Global  RTDNS_vs_Filtered  Filtered_vs_Global
+seed                                                        
+42             3.3302             0.5496              2.7806
+43             2.5634             2.2824              0.2810
+44             2.2317             1.7826              0.4491
+45             2.7381             1.8897              0.8484
+
+
+TEST — PAIRED AUPR GAINS (pp)
+
+
+      RTDNS_vs_Global  RTDNS_vs_Filtered  Filtered_vs_Global
+seed                                                        
+42             2.3213             0.9590              1.3622
+43             1.2226             1.9812             -0.7586
+44             1.2894             1.6650             -0.3756
+45             1.8528             0.9657              0.8871
+
+
+FINAL PAIRED COMPARISON SUMMARY
+
+
+  split          comparison  mean_gain_pp  std_gain_pp  min_gain_pp  \
+0   dev     RTDNS_vs_Global        2.7159       0.4603       2.2317   
+1   dev   RTDNS_vs_Filtered        1.6261       0.7491       0.5496   
+2   dev  Filtered_vs_Global        1.0898       1.1521       0.2810   
+3  test     RTDNS_vs_Global        1.6715       0.5172       1.2226   
+4  test   RTDNS_vs_Filtered        1.3927       0.5134       0.9590   
+5  test  Filtered_vs_Global        0.2788       1.0080      -0.7586   
+
+   max_gain_pp  wins  ties  losses  
+0       3.3302     4     0       0  
+1       2.2824     4     0       0  
+2       2.7806     4     0       0  
+3       2.3213     4     0       0  
+4       1.9812     4     0       0  
+5       1.3622     2     0       2  
+
+
+FINAL CONSOLIDATION COMPLETED
+Saved to: /kaggle/working/contractnli17_rtdns/352a250640187c927a36
+

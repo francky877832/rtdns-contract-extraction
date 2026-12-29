@@ -1,0 +1,152 @@
+Test contracts: 122
+Test questions: 2074
+Categories: 17
+Annotated answers: 2373
+Answerable questions: 1175
+Unanswerable questions: 899
+VERIFIED: 42 global_dynamic | Threshold: 0.09 | TP: 1678 | FP: 1190 | FN: 695
+VERIFIED: 42 filtered_dynamic | Threshold: 0.09 | TP: 1680 | FP: 1158 | FN: 693
+VERIFIED: 42 rtdns | Threshold: 0.1 | TP: 1652 | FP: 1006 | FN: 721
+VERIFIED: 43 global_dynamic | Threshold: 0.09 | TP: 1677 | FP: 1135 | FN: 696
+VERIFIED: 43 filtered_dynamic | Threshold: 0.1 | TP: 1651 | FP: 1089 | FN: 722
+VERIFIED: 43 rtdns | Threshold: 0.1 | TP: 1645 | FP: 1002 | FN: 728
+VERIFIED: 44 global_dynamic | Threshold: 0.1 | TP: 1634 | FP: 1055 | FN: 739
+VERIFIED: 44 filtered_dynamic | Threshold: 0.09 | TP: 1662 | FP: 1114 | FN: 711
+VERIFIED: 44 rtdns | Threshold: 0.08 | TP: 1715 | FP: 1129 | FN: 658
+VERIFIED: 45 global_dynamic | Threshold: 0.09 | TP: 1674 | FP: 1144 | FN: 699
+VERIFIED: 45 filtered_dynamic | Threshold: 0.09 | TP: 1672 | FP: 1079 | FN: 701
+VERIFIED: 45 rtdns | Threshold: 0.09 | TP: 1650 | FP: 1055 | FN: 723
+
+ERROR COUNTS BY SEED
+
+
+    seed            method  threshold  precision  recall    tp    fp   fn  \
+0     42    global_dynamic       0.09     0.5851  0.7071  1678  1190  695   
+1     42  filtered_dynamic       0.09     0.5920  0.7080  1680  1158  693   
+2     42             rtdns       0.10     0.6215  0.6962  1652  1006  721   
+3     43    global_dynamic       0.09     0.5964  0.7067  1677  1135  696   
+4     43  filtered_dynamic       0.10     0.6026  0.6957  1651  1089  722   
+5     43             rtdns       0.10     0.6215  0.6932  1645  1002  728   
+6     44    global_dynamic       0.10     0.6077  0.6886  1634  1055  739   
+7     44  filtered_dynamic       0.09     0.5987  0.7004  1662  1114  711   
+8     44             rtdns       0.08     0.6030  0.7227  1715  1129  658   
+9     45    global_dynamic       0.09     0.5940  0.7054  1674  1144  699   
+10    45  filtered_dynamic       0.09     0.6078  0.7046  1672  1079  701   
+11    45             rtdns       0.09     0.6100  0.6953  1650  1055  723   
+
+    fp_absent  fp_present  
+0         547         643  
+1         499         659  
+2         422         584  
+3         518         617  
+4         506         583  
+5         411         591  
+6         496         559  
+7         515         599  
+8         449         680  
+9         539         605  
+10        466         613  
+11        462         593  
+
+
+MEAN ERROR COUNTS OVER FOUR SEEDS
+
+
+                       tp      fp  fp_absent  fp_present      fn  precision  \
+method                                                                        
+global_dynamic    1665.75  1131.0      525.0       606.0  707.25     0.5958   
+filtered_dynamic  1666.25  1110.0      496.5       613.5  706.75     0.6003   
+rtdns             1665.50  1048.0      436.0       612.0  707.50     0.6140   
+
+                  recall  
+method                    
+global_dynamic    0.7020  
+filtered_dynamic  0.7022  
+rtdns             0.7019  
+
+
+RTDNS ERROR REDUCTION
+
+
+           baseline  error_type  baseline_mean  rtdns_mean  \
+0    global_dynamic          fp        1131.00      1048.0   
+1    global_dynamic   fp_absent         525.00       436.0   
+2    global_dynamic  fp_present         606.00       612.0   
+3    global_dynamic          fn         707.25       707.5   
+4  filtered_dynamic          fp        1110.00      1048.0   
+5  filtered_dynamic   fp_absent         496.50       436.0   
+6  filtered_dynamic  fp_present         613.50       612.0   
+7  filtered_dynamic          fn         706.75       707.5   
+
+   absolute_reduction  relative_reduction_pct  
+0               83.00                  7.3386  
+1               89.00                 16.9524  
+2               -6.00                 -0.9901  
+3               -0.25                 -0.0353  
+4               62.00                  5.5856  
+5               60.50                 12.1853  
+6                1.50                  0.2445  
+7               -0.75                 -0.1061  
+
+
+CATEGORY-LEVEL MEAN ERRORS
+
+
+                               tp  fp_absent  fp_present      fn
+category method                                                 
+nda-1    filtered_dynamic   74.25      43.00       23.25   53.75
+         global_dynamic     74.75      45.25       23.25   53.25
+         rtdns              76.00      33.25       21.00   52.00
+nda-10   filtered_dynamic   62.25      16.00       21.50   31.75
+         global_dynamic     64.75      17.75       22.50   29.25
+         rtdns              62.50      16.25       22.25   31.50
+nda-11   filtered_dynamic   18.75       4.50        4.00    1.25
+         global_dynamic     18.75       4.75        4.00    1.25
+         rtdns              19.00       3.00        4.00    1.00
+nda-12   filtered_dynamic  143.00      22.25       67.25   32.00
+         global_dynamic    138.50      27.75       63.25   36.50
+         rtdns             146.25      20.75       65.25   28.75
+nda-13   filtered_dynamic  174.00       8.50       83.50   51.00
+         global_dynamic    174.25      10.00       82.25   50.75
+         rtdns             177.50       8.50       82.00   47.50
+nda-15   filtered_dynamic  121.75      18.50       38.50   18.25
+         global_dynamic    120.75      14.75       33.25   19.25
+         rtdns             122.00      17.00       37.50   18.00
+nda-16   filtered_dynamic   47.50     100.25        6.75   17.50
+         global_dynamic     49.00     111.25       10.50   16.00
+         rtdns              40.75      53.25        4.25   24.25
+nda-17   filtered_dynamic   65.75      17.50       22.00    9.25
+         global_dynamic     66.00      18.00       23.50    9.00
+         rtdns              65.00      20.75       20.50   10.00
+nda-18   filtered_dynamic   47.00      10.75       19.00   32.00
+         global_dynamic     42.75      12.25       16.00   36.25
+         rtdns              44.75       8.00       18.00   34.25
+nda-19   filtered_dynamic   95.25      30.50       27.25   53.75
+         global_dynamic     92.50      26.00       23.75   56.50
+         rtdns              95.50      29.75       27.50   53.50
+nda-2    filtered_dynamic  108.75      27.00       38.25  103.25
+         global_dynamic    110.00      25.50       34.00  102.00
+         rtdns             109.75      30.75       39.75  102.25
+nda-20   filtered_dynamic   83.50      85.25       26.25   33.50
+         global_dynamic     83.25      92.00       27.50   33.75
+         rtdns              82.25      84.00       29.50   34.75
+nda-3    filtered_dynamic   88.50      27.50       20.75   34.50
+         global_dynamic     92.25      31.50       19.50   30.75
+         rtdns              88.00      24.25       21.50   35.00
+nda-4    filtered_dynamic  143.50      18.00       64.75   72.50
+         global_dynamic    146.75      21.50       68.50   69.25
+         rtdns             145.00      18.50       62.75   71.00
+nda-5    filtered_dynamic  144.25      17.00       40.00   52.75
+         global_dynamic    144.50      17.25       42.50   52.50
+         rtdns             144.00      19.00       42.00   53.00
+nda-7    filtered_dynamic  136.75      19.75       82.50   77.25
+         global_dynamic    135.25      21.50       82.75   78.75
+         rtdns             135.25      22.50       84.75   78.75
+nda-8    filtered_dynamic  111.50      30.25       28.00   32.50
+         global_dynamic    111.75      28.00       29.00   32.25
+         rtdns             112.00      26.50       29.50   32.00
+
+
+ERROR ANALYSIS COMPLETED
+Saved to: /kaggle/working/contractnli17_rtdns/352a250640187c927a36/final_test_analysis/errors
+

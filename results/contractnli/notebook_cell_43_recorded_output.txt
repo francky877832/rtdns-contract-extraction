@@ -1,0 +1,8 @@
+Protocol: 352a250640187c927a36
+Device: cuda
+Dev contracts: 42
+Dev questions: 714
+Models available: 12/12
+Evaluator fingerprints: VERIFIED
+PRE-EVALUATION CHECK: PASSED
+

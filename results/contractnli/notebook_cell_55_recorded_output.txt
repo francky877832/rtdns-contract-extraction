@@ -1,0 +1,100 @@
+FINAL TEST — CATEGORY AUPR (%)
+
+
+method    global_dynamic  filtered_dynamic    rtdns  RTDNS_vs_Global  \
+category                                                               
+nda-16           36.8131           42.9662  51.4823          14.6692   
+nda-1            51.8140           50.3929  55.0790           3.2650   
+nda-3            63.3388           62.4777  65.9319           2.5931   
+nda-18           55.5465           54.8270  57.5001           1.9537   
+nda-10           63.0735           59.9698  61.7323          -1.3412   
+nda-8            73.2220           73.1511  74.4944           1.2724   
+nda-4            62.2356           61.0932  61.7088          -0.5268   
+nda-7            54.7416           53.1796  53.5375          -1.2040   
+nda-15           82.2212           79.7166  79.9752          -2.2459   
+nda-11           86.3748           88.5223  88.7245           2.3497   
+nda-5            72.4220           69.7790  69.9306          -2.4914   
+nda-12           57.3790           61.7935  61.8919           4.5129   
+nda-19           67.2320           65.4007  65.2161          -2.0159   
+nda-17           77.3187           76.9835  76.4493          -0.8694   
+nda-13           67.3188           68.6105  67.6814           0.3626   
+nda-20           50.3304           51.4301  50.4387           0.1083   
+nda-2            53.4235           54.1006  51.7355          -1.6880   
+
+method    RTDNS_vs_Filtered       best_method  wins_vs_global  \
+category                                                        
+nda-16               8.5160             rtdns               4   
+nda-1                4.6861             rtdns               4   
+nda-3                3.4542             rtdns               4   
+nda-18               2.6731             rtdns               3   
+nda-10               1.7625    global_dynamic               1   
+nda-8                1.3432             rtdns               2   
+nda-4                0.6156    global_dynamic               1   
+nda-7                0.3579    global_dynamic               1   
+nda-15               0.2586    global_dynamic               0   
+nda-11               0.2022             rtdns               2   
+nda-5                0.1516    global_dynamic               0   
+nda-12               0.0984             rtdns               4   
+nda-19              -0.1846    global_dynamic               0   
+nda-17              -0.5342    global_dynamic               1   
+nda-13              -0.9291  filtered_dynamic               2   
+nda-20              -0.9914  filtered_dynamic               2   
+nda-2               -2.3651  filtered_dynamic               1   
+
+method    wins_vs_filtered  
+category                    
+nda-16                   4  
+nda-1                    4  
+nda-3                    4  
+nda-18                   2  
+nda-10                   3  
+nda-8                    3  
+nda-4                    2  
+nda-7                    3  
+nda-15                   2  
+nda-11                   2  
+nda-5                    2  
+nda-12                   3  
+nda-19                   2  
+nda-17                   2  
+nda-13                   1  
+nda-20                   1  
+nda-2                    1  
+
+
+MACRO-AUPR BY SEED (%)
+
+
+method  global_dynamic  filtered_dynamic    rtdns
+seed                                             
+42             62.4653           62.7356  63.2591
+43             63.7051           62.9036  65.1753
+44             63.5216           62.7099  63.8607
+45             63.2033           64.4496  65.0013
+
+
+MACRO-AUPR SUMMARY (%)
+
+
+                     mean     std      min      max
+method                                             
+global_dynamic    63.2238  0.5465  62.4653  63.7051
+filtered_dynamic  63.1997  0.8377  62.7099  64.4496
+rtdns             64.3241  0.9187  63.2591  65.1753
+
+
+BEST METHOD BY CATEGORY
+best_method
+rtdns               7
+global_dynamic      7
+filtered_dynamic    3
+Name: count, dtype: int64
+
+RTDNS improved categories vs Global: 9 / 17
+RTDNS improved categories vs Filtered: 12 / 17
+Paired category wins vs Global: 32 / 68
+Paired category wins vs Filtered: 41 / 68
+
+CATEGORY ANALYSIS COMPLETED
+Saved to: /kaggle/working/contractnli17_rtdns/352a250640187c927a36/final_test_analysis
+

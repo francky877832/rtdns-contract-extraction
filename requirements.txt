@@ -1,0 +1,12 @@
+# Research notebook environment guideline, not a fully reproduced lockfile.
+# Install an appropriate CUDA-enabled PyTorch build for the intended environment;
+# historical notebook reports torch 2.11.0+cu130.
+transformers==4.57.1
+numpy
+pandas
+torch
+scipy
+matplotlib
+safetensors
+ipython
+jupyter

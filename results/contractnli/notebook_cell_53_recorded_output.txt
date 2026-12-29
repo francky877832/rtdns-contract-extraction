@@ -1,0 +1,19 @@
+Adapted documents: 123 | evidence spans: 2404 | NLI labels: {'NotMentioned': 903, 'Entailment': 968, 'Contradiction': 220}
+Official Test contracts: 123
+Excluded contracts: 1
+Clean Test contracts: 122
+Exact Train/Test overlap: 0
+42 global_dynamic test {'aupr': 0.5868628297291575, 'p80': 0.476747077841333, 'p90': 0.0, 'max_recall': 0.8912768647281921, 'nan_precision_points': 0}
+42 filtered_dynamic test {'aupr': 0.6004852972842222, 'p80': 0.47176820208023773, 'p90': 0.0, 'max_recall': 0.898440792246102, 'nan_precision_points': 0}
+42 rtdns test {'aupr': 0.6100756215268863, 'p80': 0.49016602809706256, 'p90': 0.0, 'max_recall': 0.8967551622418879, 'nan_precision_points': 0}
+43 global_dynamic test {'aupr': 0.6058858763570862, 'p80': 0.4921613980981753, 'p90': 0.0, 'max_recall': 0.9051833122629582, 'nan_precision_points': 0}
+43 filtered_dynamic test {'aupr': 0.5983000359515729, 'p80': 0.5011740151317506, 'p90': 0.0, 'max_recall': 0.9013906447534766, 'nan_precision_points': 0}
+43 rtdns test {'aupr': 0.6181115560846742, 'p80': 0.5058604155567394, 'p90': 0.0, 'max_recall': 0.899283607248209, 'nan_precision_points': 0}
+44 global_dynamic test {'aupr': 0.601018167235292, 'p80': 0.48474834773767156, 'p90': 0.0, 'max_recall': 0.9034976822587442, 'nan_precision_points': 0}
+44 filtered_dynamic test {'aupr': 0.5972621315291141, 'p80': 0.46024904214559387, 'p90': 0.0, 'max_recall': 0.8921196797302992, 'nan_precision_points': 0}
+44 rtdns test {'aupr': 0.6139120512506254, 'p80': 0.470487386725447, 'p90': 0.0, 'max_recall': 0.8946481247366204, 'nan_precision_points': 0}
+45 global_dynamic test {'aupr': 0.6048183500466983, 'p80': 0.5015756302521008, 'p90': 0.0, 'max_recall': 0.8954909397387274, 'nan_precision_points': 0}
+45 filtered_dynamic test {'aupr': 0.6136892959551037, 'p80': 0.5005246589716684, 'p90': 0.0, 'max_recall': 0.8925410872313527, 'nan_precision_points': 0}
+45 rtdns test {'aupr': 0.6233461301235054, 'p80': 0.5049136786188579, 'p90': 0.0, 'max_recall': 0.8946481247366204, 'nan_precision_points': 0}
+ALL 12 FINAL TEST EVALUATIONS COMPLETED
+

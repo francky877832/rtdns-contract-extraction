@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these research materials, cite the frozen repository release and the related article when available. This author-review package is unpublished."
+title: "RTDNS: Negative Example Selection for Legal Contract Information Extraction — Reproducibility Materials"
+type: software
+authors:
+  - family-names: "Çelebi"
+    given-names: "Numan"
+    affiliation: "Sakarya University"
+  - family-names: "Taşcı"
+    given-names: "Tuğrul"
+    affiliation: "Sakarya University"
+  - family-names: "SAAH"
+    given-names: "Francky Ronsard"
+    affiliation: "Sakarya University"
+    orcid: "https://orcid.org/0009-0008-5199-0207"
