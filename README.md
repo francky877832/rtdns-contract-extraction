@@ -1,66 +1,81 @@
-# RTDNS — Negative example selection for legal contract information extraction
+# RTDNS — Negative Example Selection for Legal Contract Information Extraction
 
-Research reproducibility package for the unpublished manuscript **Beyond Random Negative Sampling: A Controlled Study of Negative Example Selection for Legal Contract Information Extraction**, prepared for submission to *Natural Language Processing* (Cambridge University Press).
+Research materials for **Beyond Random Negative Sampling: A Controlled Study of Negative Example Selection for Legal Contract Information Extraction**.
 
-Research team: Numan Çelebi, Tuğrul Taşcı, Francky Ronsard SAAH (Sakarya University, Department of Information Systems Engineering). Corresponding author: Francky Ronsard SAAH — [ORCID 0009-0008-5199-0207](https://orcid.org/0009-0008-5199-0207).
+Numan Çelebi, Tuğrul Taşcı, Francky Ronsard SAAH — Department of Information Systems Engineering, Sakarya University, Türkiye.
 
-**Status:** author-review package. Not a published article, not an independently rerun experiment. Author approval and redistribution licences must be confirmed before changing the GitHub repository from private to public.
+Corresponding author: Francky Ronsard SAAH ([ORCID 0009-0008-5199-0207](https://orcid.org/0009-0008-5199-0207)).
 
-## Research scope
+## Experimental design
 
-- **CUAD-11:** controlled experiment using the 11 categories with the largest number of positive fitting-partition contracts, selected from 41 original categories. Not a full-CUAD benchmark result.
-- **ContractNLI-17:** second corpus, all 17 original hypotheses, adapted to extractive evidence recovery rather than the original NLI label-classification task. The original training set is split into fit/reference/dev (339/42/42 documents); the official test partition has 123 documents, reduced to 122 after removing one exact train/test duplicate. Official dev is not used.
-- Both corpora: RoBERTa-base, 4 seeds (42–45), 3 principal methods, 4 epochs. Global Dynamic, Filtered Dynamic and RTDNS are the original matched experiment. Global Static was trained separately later and is supplementary.
-- RTDNS (TDNS + DCANS) changes the selected negative examples, not the model architecture or loss. It uses additional labeled-reference information and computation. No isolated component-ablation experiment is claimed.
+RTDNS combines temporal diversification (TDNS) and directional confusion-aware negative sampling (DCANS) for extractive contract information recovery. All methods use RoBERTa-base, the same fitting/reference/development partitions, four random seeds (42–45), four training epochs, and a matched number of positive and negative training windows within each corpus.
 
-## Contents
+| Setting | Corpus coverage | Fitting / reference / dev | Test |
+| --- | --- | --- | --- |
+| CUAD-11 | 11 of 41 clause categories, selected by training-partition frequency | 325 / 41 / 42 contracts | 102 contracts |
+| ContractNLI-17 | All 17 hypotheses, adapted to evidence-span extraction | 339 / 42 / 42 contracts | 122 contracts after removing one exact train/test duplicate |
 
-| Location | Contents |
+The results concern extractive evidence recovery, not the full CUAD benchmark or the original three-way ContractNLI classification task.
+
+### Sampling methods
+
+| Method | Negative sampling strategy |
 | --- | --- |
-| `notebooks/` | Two archived development notebook source snapshots, unchanged cell source; outputs and execution metadata removed. |
-| `configs/` | Original CUAD protocol, evaluator hashes, test lock and split manifest; both notebook-derived training configurations. |
-| `results/run_metrics.csv` | All 48 original principal dev/test run evaluations, original numerical precision. |
-| `results/cuad/` | Combined curves, category scores, training histories; ZIP of 104 original numeric artifacts. |
-| `results/contractnli/` | Full-precision numerical evaluations and selected historical numeric/audit console records. |
-| `results/static/` | Verified supplementary static results (all four CUAD test seeds; ContractNLI seed 42 dev and test only). |
-| `provenance/` | Exact source links, historical archive identifiers, hashes, checks against online output. |
-| `scripts/` | Dependency-free audit and table regeneration from archived results. |
-| `DATA_AVAILABILITY.md` | Sources, materials included/excluded, known limitations. |
-| `LICENSE_STATUS.md` | Licensing checks before public release. |
-| `SHA256SUMS.txt` | File integrity manifest for this package. |
+| Global Static | A uniform global negative subset selected once and reused across epochs. |
+| Global Dynamic | A new uniform global negative subset each epoch. |
+| Filtered Dynamic | A new random subset each epoch from the annotation-filtered candidate pool. |
+| RTDNS | Annotation-filtered sampling with temporal diversification and directional confusion-aware redirection. |
 
-## Reproduce the primary result tables (CPU only)
+The three dynamic methods form the original matched campaign. Global Static was trained separately as a retrospective baseline using the same protocol and matched training budget. RTDNS uses additional labeled-reference information and probe computation.
 
-From the repository root, Python 3.10+:
+## Results
 
-```sh
+Pooled area under the precision–recall curve (AUPR), mean ± sample standard deviation in percent over four seeds.
+
+| Method | CUAD-11 dev | CUAD-11 test | ContractNLI-17 dev | ContractNLI-17 test |
+| --- | ---: | ---: | ---: | ---: |
+| Global Static | 63.33 ± 0.24 | 66.69 ± 0.44 | 69.28 ± 0.56 | 59.03 ± 0.71 |
+| Global Dynamic | 63.62 ± 1.00 | 66.31 ± 1.03 | 70.07 ± 1.39 | 59.96 ± 0.88 |
+| Filtered Dynamic | 63.71 ± 1.32 | 67.26 ± 0.80 | 71.16 ± 0.37 | 60.24 ± 0.76 |
+| RTDNS | **65.27 ± 1.31** | **68.91 ± 0.65** | **72.78 ± 1.04** | **61.64 ± 0.57** |
+
+RTDNS improves mean pooled test AUPR by 1.66 and 1.39 percentage points over Filtered Dynamic on CUAD-11 and ContractNLI-17, respectively. The positive paired test differences against both dynamic controls are consistent across four seeds; exact two-sided sign-flip tests do not establish significance at the 5% level. The static comparison is descriptive and retrospective.
+
+All 64 development/test evaluation records (4 methods × 4 seeds × 2 corpora × 2 splits) are available in [results/run_metrics.csv](results/run_metrics.csv). The Results table is derived from saved evaluation scores, not an independent model-training replication.
+
+## Repository
+
+| Path | Contents |
+| --- | --- |
+| notebooks/ | Implementation and analysis notebook source snapshots. |
+| configs/ | Experiment settings, CUAD split manifest and evaluator hashes. |
+| results/run_metrics.csv | Full numerical evaluation table for all four methods. |
+| results/cuad/ | CUAD dynamic campaign numerical artifacts, curves, categories and histories. |
+| results/contractnli/ | ContractNLI dynamic campaign full-precision scores and recorded numerical diagnostics. |
+| results/static/ | All 16 Global Static evaluation records and 32 epoch history records from the original saved Kaggle notebook outputs. |
+| provenance/ | Versioned Kaggle sources, evaluation audit and file fingerprints. |
+| scripts/ | CPU-only result validation and result-table computation. |
+
+## Reproducing evaluation summaries
+
+Python 3.10 or later. The following scripts require only the Python standard library:
+
+```bash
 python scripts/verify_results.py
 python scripts/reproduce_tables.py
 ```
 
-The first command checks archived-result consistency and the matched design, without a GPU or external downloads. The second prints mean ± sample SD in percent, paired AUPR differences, and exact two-sided paired sign-flip p-values. These are recomputations of saved results, not reruns of model training.
+See [REPRODUCING_TRAINING.md](REPRODUCING_TRAINING.md) for the experimental environment and training protocol, including the separate static notebook versions. Full model-training reproduction has not been independently executed.
 
-## Training and evaluation
+## Data and software
 
-Read [REPRODUCING_TRAINING.md](REPRODUCING_TRAINING.md) before using the notebooks. **Do not Run All:** historical cells include restore operations, enabled training/evaluation launchers, data paths that must be adapted, and a locked test protocol. Some exact historical checkpoints and sampling artifacts must still be retrieved. A fresh end-to-end run is not certified by this package.
+- [CUAD](https://github.com/The-Atticus-Project/cuad)
+- [ContractNLI](https://stanfordnlp.github.io/contract-nli/)
+- [RoBERTa-base](https://huggingface.co/FacebookAI/roberta-base)
+- [Data availability and versioned Kaggle resources](DATA_AVAILABILITY.md)
 
-## Main test results (pooled AUPR, %)
+The original source code and analysis scripts are licensed under the [MIT License](LICENSE). Original datasets, pretrained models, third-party resources and research-result artifacts are not relicensed by this software licence.
 
-| Corpus | Global Dynamic | Filtered Dynamic | RTDNS |
-| --- | ---: | ---: | ---: |
-| CUAD-11 | 66.31 ± 1.03 | 67.26 ± 0.80 | 68.91 ± 0.65 |
-| ContractNLI-17 | 59.96 ± 0.88 | 60.24 ± 0.76 | 61.64 ± 0.57 |
+## Citation
 
-RTDNS has a positive paired test difference in all four seeds against both controls in each corpus. The exact two-sided sign-flip tests with four matched seeds do not establish statistical significance at 5%. Generalization beyond these settings is untested.
-
-## Citing
-
-When available, cite the final article and the frozen repository release or archival DOI. No DOI or publication status is claimed yet. See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for dataset citations.
-
-## Release checklist
-
-1. Create a private repository and upload the **contents** of this folder.
-2. Confirm with all authors that source code, results and public release are authorized. Establish licences; see LICENSE_STATUS.md.
-3. Recover remaining available artifacts from the pinned Kaggle sources, validate them, and update the availability inventory.
-4. Run the two audit commands, publish a tagged release and preferably archive it in a persistent repository (e.g. Zenodo).
-5. Insert the real release link/DOI and any remaining access limitations into the manuscript's Data Availability Statement before submission.
+Repository citation metadata are provided in [CITATION.cff](CITATION.cff).

@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-message: "If you use these research materials, cite the frozen repository release and the related article when available. This author-review package is unpublished."
+message: "If you use these research materials, please cite this repository."
 title: "RTDNS: Negative Example Selection for Legal Contract Information Extraction — Reproducibility Materials"
 type: software
+repository-code: "https://github.com/francky877832/rtdns-contract-extraction"
+license: MIT
 authors:
   - family-names: "Çelebi"
     given-names: "Numan"

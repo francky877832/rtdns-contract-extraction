@@ -4,7 +4,8 @@ import itertools
 import statistics
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-METHODS = ("global_dynamic", "filtered_dynamic", "rtdns")
+DYNAMIC_METHODS = ("global_dynamic", "filtered_dynamic", "rtdns")
+METHODS = ("global_static", *DYNAMIC_METHODS)
 CORPORA = ("CUAD-11", "ContractNLI-17")
 SEEDS = (42, 43, 44, 45)
 METRICS = ("aupr", "p80", "p90", "max_recall")
@@ -32,9 +33,9 @@ def main():
                     vals = [100*float(scores[corpus,split,method,s][m]) for s in SEEDS]
                     cols.append(f"{statistics.mean(vals):.2f} +/- {statistics.stdev(vals):.2f}")
                 print(f"{method:18s}", " | ".join(cols))
-            for baseline in METHODS[:2]:
+            for baseline in DYNAMIC_METHODS[:2]:
                 d = [100*(float(scores[corpus,split,"rtdns",s]["aupr"])-float(scores[corpus,split,baseline,s]["aupr"])) for s in SEEDS]
                 print(f"RTDNS vs {baseline}: mean={statistics.mean(d):+.4f} pp, SD={statistics.stdev(d):.4f}, per seed={[round(x,4) for x in d]}, exact two-sided p={sign_flip_p(d):.4f}")
-    print("\nStatic supplementary records not included in principal paired analysis.")
+    print("\nGlobal Static is displayed as a retrospective descriptive baseline, separate from the principal paired tests.")
 if __name__ == "__main__":
     main()

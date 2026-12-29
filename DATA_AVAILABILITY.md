@@ -1,36 +1,35 @@
 # Data and code availability
 
-This file is an inventory, not a claim that an external repository has already been published.
+Versioned research materials for RTDNS. Numerical records and archive sources were checked on 29 December 2026.
 
-## Original datasets
+## Datasets and model
 
-- CUAD: Hendrycks et al. (2021), *CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review*. Official repository: https://github.com/The-Atticus-Project/cuad . This study uses a selected 11-category subset; see configs/cuad/protocol.json.
-- ContractNLI: Koreeda and Manning (2021), *ContractNLI: A Dataset for Document-level Natural Language Inference for Contracts*. Official project: https://stanfordnlp.github.io/contract-nli/ . All 17 hypotheses are adapted to extractive evidence recovery; the test set is decontaminated as documented in the notebook.
-- RoBERTa-base: https://huggingface.co/FacebookAI/roberta-base .
+- CUAD (Hendrycks et al., 2021): [official dataset and evaluator](https://github.com/The-Atticus-Project/cuad).
+- ContractNLI (Koreeda and Manning, 2021): [official dataset](https://stanfordnlp.github.io/contract-nli/).
+- [RoBERTa-base](https://huggingface.co/FacebookAI/roberta-base).
 
-Raw contracts, model weights, per-document predicted passages and feature caches are not redistributed in this package. Obtain data and base model from the original sources according to their terms.
+CUAD-11 uses eleven categories selected from the fitting partition. ContractNLI-17 uses all seventeen hypotheses in an evidence-span extraction formulation. The official ContractNLI test set is reduced from 123 to 122 contracts after removing one exact training/test duplicate.
 
-## Historical experiment sources
+## Experiment records
 
-| Corpus / campaign | Source | Verified availability |
+| Dataset and campaign | Archived source | Available records |
 | --- | --- | --- |
-| CUAD-11 dynamic | https://www.kaggle.com/datasets/jira877832/cuad11-final-results-3-methods4seeds (v1) | Protocol identifier and 12 dev metrics records match the corrected local archive. Numeric test records recovered from local original ZIP. |
-| CUAD-11 static | https://www.kaggle.com/code/jira877832/cuad-true (v29) | Four Global Static test AUPR records; no complete static raw record verified. |
-| CUAD-11 sampling audit | https://www.kaggle.com/code/jira877832/cuad-true/output?scriptVersionId=381226649 (v30) | Negative retention audit located. |
-| ContractNLI-17 dynamic | https://www.kaggle.com/code/saahfranckyronsard/contractnli-17/output?scriptVersionId=376875173 (v18) | 24 original metric rows match notebook at 6-digit precision. Full precision recovered from saved notebook cells. Original 83.04 MB ZIP visible; not downloaded/verified in full. |
-| ContractNLI-17 static | https://www.kaggle.com/code/saahfranckyronsard/contractnli-17/output?scriptVersionId=381528181 (v19) | Separate Global Static seed 42 dev/test metric previews verified, other seeds not independently checked. |
+| CUAD-11, three dynamic methods | [Kaggle results dataset, v1](https://www.kaggle.com/datasets/jira877832/cuad11-final-results-3-methods4seeds) | 24 dev/test evaluations, original local numeric artifacts, training histories, PR curves, category metrics and split provenance |
+| CUAD-11, Global Static | [Kaggle notebook v29](https://www.kaggle.com/code/jira877832/cuad-true?scriptVersionId=381091665) | 8 dev/test evaluations at original printed precision; training, evaluation and static sampling source |
+| CUAD-11, retention audit | [Kaggle notebook v30](https://www.kaggle.com/code/jira877832/cuad-true/output?scriptVersionId=381226649) | Negative-window retention audit |
+| ContractNLI-17, three dynamic methods | [Kaggle notebook v18](https://www.kaggle.com/code/saahfranckyronsard/contractnli-17?scriptVersionId=376875173) | 24 dev/test evaluations at original printed precision and recorded numerical diagnostics |
+| ContractNLI-17, Global Static | [Kaggle notebook v19](https://www.kaggle.com/code/saahfranckyronsard/contractnli-17?scriptVersionId=381528181) | 8 dev/test evaluations at original printed precision; separate training and evaluation source |
 
-Protocol labels: CUAD-11 `62c1b2de8f52cd467a09`; ContractNLI-17 `352a250640187c927a36`. These are experiment identifiers, not Kaggle version identifiers.
+The experiment protocol identifiers are `62c1b2de8f52cd467a09` (CUAD-11) and `352a250640187c927a36` (ContractNLI-17).
 
-## Remaining limitations
+## Repository coverage
 
-- CUAD-11 original local corrected archive contains predictions, but they are not redistributed here. The public Kaggle dataset's licence is shown as Unknown.
-- Full ContractNLI dynamic archive and all model files not independently recovered, validated or redistributed. A model file for RTDNS seed 42 was visible.
-- Exact archived ContractNLI manifest is visible on Kaggle but is not included as a verified original byte-level copy; the package supplies configuration transcribed from the notebook, protocol ID and split counts.
-- Static full four-seed raw predictions/metrics not completely recovered. Static results are kept apart from the primary comparison.
-- Source notebooks include historical restore and experiment-specific paths. They document the implementation but are not claimed as one-click runnable snapshots of the exact original training versions.
-- A repository release and persistent identifier do not yet exist.
+The consolidated CSV includes 64 original evaluations: four seeds, four methods, two corpora and two partitions. The three dynamic policies account for 48 evaluations and Global Static for 16. Static runs are identified by the campaign field in the CSV. The static training history includes all 32 recorded epochs across eight runs.
 
-## Cambridge submission
+The numerical records were transcribed from the saved evaluation outputs or obtained from the original numeric artifacts; they were not generated by new inference. The accompanying notebooks retain their original source cells, with execution outputs removed. Versioned Kaggle pages provide the separately executed Global Static cells and historical inputs.
 
-The journal requires a manuscript data availability statement and encourages sharing code/models through durable repositories. See https://www.cambridge.org/core/journals/natural-language-processing/information/journal-policies/research-transparency . Before submission, replace planned-deposit language in the manuscript with the URL and identifier of the actual release and an accurate description of unavailable materials. The verification here establishes consistency of archived aggregate results, not independent reruns or complete model reproducibility.
+## Materials not included
+
+Raw contract texts, per-document extracted passages, raw logits, feature caches, epoch schedule arrays and trained model weights are not redistributed here. The full original ContractNLI-17 result ZIP is visible in the version 18 Kaggle outputs, but its contents have not been independently checksum-verified. Complete model-checkpoint availability across all methods and seeds has not been established. The exact ContractNLI split-manifest file is available in the historical Kaggle output listing; this repository includes the protocol identifier, split counts and notebook configuration rather than a verified copy of that file.
+
+The original repository software is MIT-licensed. Dataset and model licences remain those of their respective providers. Research results are provided for scholarly inspection; no separate data licence is asserted for externally sourced materials.

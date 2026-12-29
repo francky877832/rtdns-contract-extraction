@@ -1,6 +1,7 @@
 
 CUAD-11 | dev | %, mean +/- sample SD
 method                 AUPR             P@80R            P@90R            max recall
+global_static      63.33 +/- 0.24 | 55.87 +/- 1.95 | 0.00 +/- 0.00 | 89.49 +/- 0.25
 global_dynamic     63.62 +/- 1.00 | 56.54 +/- 1.06 | 6.57 +/- 13.15 | 91.05 +/- 0.93
 filtered_dynamic   63.71 +/- 1.32 | 55.69 +/- 2.51 | 0.00 +/- 0.00 | 89.34 +/- 1.51
 rtdns              65.27 +/- 1.31 | 58.05 +/- 1.14 | 0.00 +/- 0.00 | 88.97 +/- 0.69
@@ -9,6 +10,7 @@ RTDNS vs filtered_dynamic: mean=+1.5575 pp, SD=2.0772, per seed=[-0.9145, 3.103,
 
 CUAD-11 | test | %, mean +/- sample SD
 method                 AUPR             P@80R            P@90R            max recall
+global_static      66.69 +/- 0.44 | 62.45 +/- 1.56 | 30.16 +/- 2.56 | 93.63 +/- 0.56
 global_dynamic     66.31 +/- 1.03 | 61.87 +/- 1.62 | 27.98 +/- 1.62 | 93.14 +/- 0.32
 filtered_dynamic   67.26 +/- 0.80 | 63.26 +/- 1.90 | 29.26 +/- 1.63 | 93.52 +/- 0.24
 rtdns              68.91 +/- 0.65 | 65.69 +/- 1.71 | 30.86 +/- 2.05 | 93.47 +/- 0.19
@@ -17,6 +19,7 @@ RTDNS vs filtered_dynamic: mean=+1.6553 pp, SD=1.3223, per seed=[0.2279, 0.8443,
 
 ContractNLI-17 | dev | %, mean +/- sample SD
 method                 AUPR             P@80R            P@90R            max recall
+global_static      69.28 +/- 0.56 | 63.01 +/- 2.50 | 30.60 +/- 2.77 | 94.71 +/- 0.48
 global_dynamic     70.07 +/- 1.39 | 64.90 +/- 1.10 | 30.96 +/- 2.17 | 94.74 +/- 0.20
 filtered_dynamic   71.16 +/- 0.37 | 65.35 +/- 1.51 | 31.32 +/- 1.86 | 94.44 +/- 0.55
 rtdns              72.78 +/- 1.04 | 67.86 +/- 1.36 | 36.34 +/- 8.01 | 94.44 +/- 0.62
@@ -25,10 +28,11 @@ RTDNS vs filtered_dynamic: mean=+1.6261 pp, SD=0.7491, per seed=[0.5496, 2.2824,
 
 ContractNLI-17 | test | %, mean +/- sample SD
 method                 AUPR             P@80R            P@90R            max recall
+global_static      59.03 +/- 0.71 | 47.41 +/- 3.30 | 0.00 +/- 0.00 | 89.62 +/- 0.38
 global_dynamic     59.96 +/- 0.88 | 48.88 +/- 1.06 | 0.00 +/- 0.00 | 89.89 +/- 0.66
 filtered_dynamic   60.24 +/- 0.76 | 48.34 +/- 2.07 | 0.00 +/- 0.00 | 89.61 +/- 0.45
 rtdns              61.64 +/- 0.57 | 49.29 +/- 1.66 | 0.00 +/- 0.00 | 89.63 +/- 0.22
 RTDNS vs global_dynamic: mean=+1.6715 pp, SD=0.5172, per seed=[2.3213, 1.2226, 1.2894, 1.8528], exact two-sided p=0.1250
 RTDNS vs filtered_dynamic: mean=+1.3927 pp, SD=0.5134, per seed=[0.959, 1.9812, 1.665, 0.9657], exact two-sided p=0.1250
 
-Static supplementary records not included in principal paired analysis.
+Global Static is displayed as a retrospective descriptive baseline, separate from the principal paired tests.

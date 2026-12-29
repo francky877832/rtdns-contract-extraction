@@ -1,28 +1,40 @@
-# Training reproduction guide
+# Experimental reproduction
 
-The notebooks retain every original source cell. Their saved outputs were removed to avoid distributing contract excerpts and bloated figures. Selected numeric outputs are retained under results/. Source hashes in provenance/source_hashes.json are for the original private notebooks; cleaned notebooks have different file hashes.
+## Environment
 
-## Prerequisites
+The recorded notebook environment used Transformers 4.57.1 and PyTorch 2.11.0+cu130. The notebooks use standard Python scientific libraries listed in requirements.txt. Their data paths refer to Kaggle resources and may require adjustment for other environments. The dependency file is a guide rather than a fully captured environment lock.
 
-- Kaggle GPU for training (historical CUDA environment reported PyTorch 2.11.0+cu130 and Transformers 4.57.1); CPU for preprocessing and archived numerical audit.
-- Obtain official CUAD / ContractNLI data and CUAD evaluator code; see DATA_AVAILABILITY.md.
-- Use the original notebook input paths or explicitly set DATA_DIR, CUAD_REPO, MODEL_NAME, OUTPUT and CACHE_INPUT. Match evaluator fingerprints (configs/cuad/official_code_hashes.json). Do not load untrusted pickle or torch files.
-- The provided requirements.txt is a dependency guide, not a complete environment lock: other exact dependency versions were not fully recovered.
+## Protocol
 
-## Recommended order
+| Parameter | CUAD-11 | ContractNLI-17 |
+| --- | --- | --- |
+| Base model | RoBERTa-base | RoBERTa-base |
+| Target categories | 11 | 17 |
+| Seeds | 42, 43, 44, 45 | 42, 43, 44, 45 |
+| Epochs | 4 | 4 |
+| Max sequence length | 512 | 512 |
+| Document stride | 256 | 256 |
+| Physical batch size | 4 | 4 |
+| Gradient accumulation | 8 | 8 |
+| Learning rate | 3e-5 | 3e-5 |
+| Positive windows per epoch | 6,730 | 11,449 |
+| Negative windows per epoch | 6,730 | 11,449 |
+| Optimizer updates per run | 1,684 | 2,864 |
+| Protocol ID | `62c1b2de8f52cd467a09` | `352a250640187c927a36` |
 
-1. Open the matching notebook individually. Start a clean session, configure inputs and an isolated output directory. Read the configuration and the archived split settings.
-2. Execute configuration, document partitioning, features, sampler and CPU preflight sections. Verify protocol IDs, category counts, split fingerprints, and expected budgets. Do not inspect test labels during model selection.
-3. Inspect the training definitions and launchers, including restore cells. Skip unrelated historical restoration, exploratory variants and final-static-only overrides for the principal comparison. Select seeds 42–45 and only global_dynamic, filtered_dynamic, rtdns. Do not overwrite historical outputs.
-4. Run the principal training for four epochs after CPU audit. The expected optimizer updates per run are CUAD 1,684 and ContractNLI 2,864. Keep run manifests, epoch IDs, DCANS records, model configs and checkpoints.
-5. Evaluate dev first with the verified CUAD evaluator. Review the prespecified protocol, then enable final test explicitly. For ContractNLI, ensure the one exact duplicate is excluded, leaving 122 test documents. Evaluate against identical held-out documents for every method and seed.
-6. Archive numerical scores, curves, histories, predictions (subject to redistribution rights), manifests and environment. Label any new training or evaluation as a reproduction run, not a historical run.
-7. Compare new outputs separately with the existing saved results. Numerical equality is not guaranteed even with the same seed and software, especially across GPUs.
+## Workflow
 
-## Configuration caveats
+1. Obtain the original datasets and model from the sources in DATA_AVAILABILITY.md.
+2. Configure dataset, evaluator, model and output paths in the notebook. Match the recorded partition construction and evaluator fingerprints.
+3. Construct the extractive QA features, verify the partition sizes and run the CPU preflight.
+4. Train each method and seed independently with the fixed positive/negative window budget and optimizer update count. For Global Static the selected negative set is reused in all four epochs.
+5. Evaluate the development partition before the test partition; preserve the test protocol lock and identical evaluation conditions across methods.
+6. Record metrics, precision–recall curves, configurations, training histories and run provenance.
 
-CUAD's local notebook snapshot contains a mix of campaign and recovery cells, including late restoration and a separate Global Static override. ContractNLI's local notebook includes hard-coded backup restoration and launchers that set RUN_TRAINING and RUN_TEST to True. Do not Run All. Recovery of the exact fixed historical notebook versions and schedule arrays is an outstanding step. See the pinned Kaggle versions and configs/ for the current record.
+The source snapshots under notebooks/ include historical restoration and explicit training/evaluation launchers. They are not validated as single-command end-to-end executions. The fixed historical Global Static sources are the complete [CUAD v29 notebook](https://www.kaggle.com/code/jira877832/cuad-true?scriptVersionId=381091665) and [ContractNLI v19 notebook](https://www.kaggle.com/code/saahfranckyronsard/contractnli-17?scriptVersionId=381528181), which contain the separate training and evaluation cells.
 
-## Static comparison
+The original dynamic campaign has 24 trained runs (three methods, four seeds, two corpora). The later static campaign has eight trained runs. The test comparison for the original three dynamic methods is analyzed separately from the retrospective static baseline.
 
-Global Static was run separately after the main dynamic campaign. Do not use partially recovered static rows in the paired principal comparison. Record its source snapshot separately if reproducing it.
+## Numerical reproducibility
+
+The two scripts in scripts/ check and recompute the reported numerical summaries without external dependencies. This is a reanalysis of archived evaluation scores; it does not rerun model training or independently evaluate all trained checkpoints.
