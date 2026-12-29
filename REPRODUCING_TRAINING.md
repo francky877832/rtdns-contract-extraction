@@ -35,6 +35,10 @@ The source snapshots under notebooks/ include historical restoration and explici
 
 The original dynamic campaign has 24 trained runs (three methods, four seeds, two corpora). The later static campaign has eight trained runs. The test comparison for the original three dynamic methods is analyzed separately from the retrospective static baseline.
 
+## Reusing trained models
+
+The [checkpoint manifest](provenance/checkpoint_manifest.csv) lists all 32 saved final-epoch Hugging Face model directories, with versioned Kaggle output URLs and paths to `model.safetensors` and `config.json`. Download the corresponding run's entire `model/` directory (including tokenizer files), preserving its corpus, method and seed. Load it with the notebook's recorded Transformers version using `AutoModelForQuestionAnswering.from_pretrained(model_dir)` and `AutoTokenizer.from_pretrained(model_dir)`. Follow the original notebook's split and evaluation protocol. File listings were verified; independent model loading and inference have not been executed.
+
 ## Numerical reproducibility
 
 The two scripts in scripts/ check and recompute the reported numerical summaries without external dependencies. This is a reanalysis of archived evaluation scores; it does not rerun model training or independently evaluate all trained checkpoints.

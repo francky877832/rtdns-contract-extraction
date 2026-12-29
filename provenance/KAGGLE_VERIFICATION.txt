@@ -24,3 +24,11 @@ The previously recovered four CUAD test AUPR values and two ContractNLI seed 42 
 Recorded optimizer updates per run: CUAD 1684, ContractNLI 2864.
 The CUAD retention audit (v30) is at https://www.kaggle.com/code/jira877832/cuad-true/output?scriptVersionId=381226649.
 All numbers are derived from existing saved evaluations; no independent training or inference was performed in this archival audit.
+
+Trained model checkpoints — 29 December 2026
+All 32 model.safetensors files were located individually in public Kaggle output listings. Exact corpus/method/seed paths are recorded in checkpoint_manifest.csv.
+CUAD-11 v16, 12 file listings: https://www.kaggle.com/code/jira877832/cuad-true/output?scriptVersionId=376247658
+CUAD-11 v29, 4 file listings: https://www.kaggle.com/code/jira877832/cuad-true/output?scriptVersionId=381091665
+ContractNLI-17 v18, 12 file listings: https://www.kaggle.com/code/saahfranckyronsard/contractnli-17/output?scriptVersionId=376875173
+ContractNLI-17 v19, 4 file listings: https://www.kaggle.com/code/saahfranckyronsard/contractnli-17/output?scriptVersionId=381528181
+This verifies the presence of the file listings, not the byte-level integrity of the weights or independent inference.

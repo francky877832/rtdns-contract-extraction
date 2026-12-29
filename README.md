@@ -73,6 +73,7 @@ See [REPRODUCING_TRAINING.md](REPRODUCING_TRAINING.md) for the experimental envi
 - [ContractNLI](https://stanfordnlp.github.io/contract-nli/)
 - [RoBERTa-base](https://huggingface.co/FacebookAI/roberta-base)
 - [Data availability and versioned Kaggle resources](DATA_AVAILABILITY.md)
+- [All 32 trained model checkpoints: exact Kaggle versions and paths](provenance/checkpoint_manifest.csv). Model weights remain in the versioned Kaggle outputs rather than being duplicated on GitHub.
 
 The original source code and analysis scripts are licensed under the [MIT License](LICENSE). Original datasets, pretrained models, third-party resources and research-result artifacts are not relicensed by this software licence.
 
